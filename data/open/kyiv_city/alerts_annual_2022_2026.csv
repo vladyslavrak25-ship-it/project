@@ -1,0 +1,6 @@
+﻿year,recorded_calendar_days,alert_starts,event_hours_by_start_year,alert_hours_in_calendar_year,days_with_alert,pct_recorded_days_with_alert,median_event_minutes_started_year
+2022,307,592,621.866,621.866,228,74.27,48.95
+2023,365,301,401.782,401.782,194,53.15,55.18
+2024,366,501,541.422,541.422,264,72.13,33.92
+2025,365,511,739.759,739.759,296,81.1,35.15
+2026,334,1061,972.424,972.424,275,82.34,30.18

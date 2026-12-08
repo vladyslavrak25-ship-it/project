@@ -1,0 +1,16 @@
+{
+  "source_file": "airAlert_2026-12-07.json",
+  "source_url": "https://data.kyivcity.gov.ua/dataset/statystyka-povitrianykh-tryvoh-u-misti-kyievi",
+  "sha256": "09cf3e7f4abecd8cdb50227b752c36bcd0007148e1be74d34ff3f8b5054c6239",
+  "rows": 2966,
+  "events_used": 2966,
+  "methodology": "Event counts by start, durations split by calendar day. No timezone correction; source datetimes have no offset.",
+  "limitations": [
+    "Alert does not mean strike or civilian harm",
+    "No respondent-level migration variables",
+    "Alarm reason/level absent for most of file",
+    "Partial first period, latest snapshot may omit later 2026-11-30 events"
+  ],
+  "invalid_examples": [],
+  "overlapping_ids_examples": []
+}
