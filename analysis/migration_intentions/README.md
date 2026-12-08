@@ -32,3 +32,6 @@ UNHCR MDL terms обмежують повторне поширення наві�
 - UNHCR MDL terms: https://microdata.unhcr.org/index.php/terms-of-use
 - Onuch et al. (2024), MOBILISE Online Surveys: https://reshare.ukdataservice.ac.uk/856667/ ; DOI 10.5255/UKDA-SN-856667
 - UKDS access conditions: https://ukdataservice.ac.uk/find-data/access-conditions/safeguarded-access/
+
+## 2026-12-09 — нова документація 856910
+856667_MOBILISE_data(1).zip є байт-ідентичним дублікатом раніше отриманого ZIP (SHA-256 234e77d99cf9eb2dd8a9a0921d0b24ef05945ed361647fcece4f63943c263051). 856910_documentation.zip отримано, SHA-256 0257305ef7176502c1dad40b230cf22e9a3d2ec738eabce284cd8972472c9e0b. Це анкети, не мікродані; прочитано англомовні польові анкети України W1/W2. W1 Q45 і W2 m1_migdesire — гіпотетичне бажання жити/працювати за кордоном протягом двох років. W2 d9_employment (самозайнятість окремо), d9a_wrkfrmhom, d11_famsituation, d12_economyevol, d13_situationevol, d15_losejob, m7_contact_ — кандидати. W1 Q54 і W2 експеримент framing: контроль, репресії, економічні труднощі (робота та дохід разом), представництво; еміграція серед кількох відповідей. Це ефект фреймінгу, не причинний ефект реальної втрати доходу. Мікродані 856910 та документація саме 856667 залишаються відсутніми. Довоєнний період і загальнонаціональна вибірка обмежують перенесення на Київ 2026. Сирі файли не публікувалися.
