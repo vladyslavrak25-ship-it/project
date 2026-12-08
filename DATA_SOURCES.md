@@ -9,8 +9,9 @@
 
 ## 02 Економіка
 - **КМДА:** [показники ринку праці Києва](https://dprp.kyivcity.gov.ua/pokaznyky-rynku-pratsi-mista-kyieva).
-- **КМІС:** [обстеження матеріального становища 1994–2025](https://zenodo.org/records/23232488); ліцензію кожного компонента перевірити перед копіюванням.
+- **КМІС:** [обстеження матеріального становища 1994–2025](https://zenodo.org/records/23232488); **ODC-By 1.0**, відкритий CSV і кодбук у `data/open/kiis_financial_1994_2025/`.
 - **Info Sapiens / Omnibus:** [внутрішні переміщення, 2022–2026; Discuss Data, ODbL](https://discuss-data.net/dataset/489f91e0-496d-4318-bd12-9aaa803e4c6e/).
+- **Info Sapiens Employment and Self-being 2020–2026:** [Discuss Data, ODbL](https://discuss-data.net/dataset/e102dfdc-9c54-4102-989c-a0dbf1a7fead/). Стиснений SAV у `data/open/info_sapiens_employment_2020_2026/`.
 - **CASE / КМІС:** [економічні можливості та наміри виїхати, 2025](https://cost.ua/ekonomichni-mozhlyvosti-zdatni-strymaty-migratsiyu-ukrayintsiv-rezultaty-opytuvannya/). Відкритого CSV підтверджено не було.
 - **MOBILISE:** [UK Data Service study 856910](https://reshare.ukdataservice.ac.uk/856910/); обмежений доступ, не копіювати в public GitHub.
 
