@@ -46,9 +46,11 @@ record_type,path_or_group,bytes,git_blob_sha,status,audit_date
 "github_file","game/prototypes/kyiv_migration_hybrid_prototype.html","33755","f2ef84e3b41c73c716159393d2369abcd8688c72","present_in_tree","2026-12-09"
 "external_group","Google Drive / shared archive (73 records)","","","metadata_listed_not_content_verified","2026-12-09"
 "external_group","Google Drive / restricted archive (61 records)","","","metadata_listed_not_content_verified; no public redistribution","2026-12-09"
-"missing_group","1551 annual JSON 2022-2023","","","not_found_as_standalone_files; restricted address-level content","2026-12-09"
+"external_group","1551 annual ZIP 2022-2026","254552482","","five ZIP received in chat; streamed and audited; raw backup unverified; no public raw data","2026-12-09"
 "external_group","UNHCR IDP Intentions Round 4 microdata","","","two CSV received; structure checked; terms and backup pending","2026-12-09"
 "pending_source","MOBILISE 856910 microdata","","","separate collection; access not confirmed","2026-12-09"
 "unverified_group","Early PDF/HTML and image attachments","","","historical gap; some prototypes recovered; library/ZIP matching pending","2026-12-09"
 "external_group","Two chat-history PDF exports","","","available in current chat; keep privately backed up","2026-12-09"
 "external_group","MOBILISE 856667 online survey","","","ZIP received; safeguarded EUL; no public redistribution; cloud AI permission and backup pending","2026-12-09"
+
+"github_group","analysis/infrastructure/1551/","","","aggregate audit and reproducible code","2026-12-09"
