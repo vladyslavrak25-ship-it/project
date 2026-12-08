@@ -1,0 +1,21 @@
+# Private / third-party-restricted datasets must never enter public Git history
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.secrets.*
+data/private/
+data/restricted/
+data/licensed/
+data/identifiable/
+data/1551_raw/
+**/.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.vscode/
+# Do not add unreviewed archives of raw respondent records
+*.zip
+*.7z
+*.rar

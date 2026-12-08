@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Parameter catalogue contract v1",
+  "type": "object",
+  "required": [
+    "project_id",
+    "catalog_version",
+    "simulation_target",
+    "sources",
+    "parameters"
+  ],
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "catalog_version": {
+      "type": "string"
+    },
+    "generated_date": {
+      "type": "string"
+    },
+    "simulation_target": {
+      "type": "object"
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "source_id",
+          "title",
+          "status"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "parameter_id",
+          "label_uk",
+          "role",
+          "definition",
+          "value",
+          "unit",
+          "status",
+          "evidence_kind",
+          "source_ids",
+          "publication_permission",
+          "scenario_bounds"
+        ],
+        "properties": {
+          "parameter_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9_]+$"
+          },
+          "label_uk": {
+            "type": "string"
+          },
+          "role": {
+            "enum": [
+              "outcome",
+              "candidate_factor",
+              "candidate_agent_attribute",
+              "model_assumption",
+              "calibration_target",
+              "control"
+            ]
+          },
+          "definition": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "null"
+            ]
+          },
+          "unit": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "scale": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "pending_definition",
+              "pending_source",
+              "candidate",
+              "verified",
+              "assumption",
+              "excluded"
+            ]
+          },
+          "evidence_kind": {
+            "enum": [
+              "unassessed",
+              "descriptive",
+              "association",
+              "experimental_scenario",
+              "causal_identification",
+              "theoretical_assumption"
+            ]
+          },
+          "geography": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "target_population": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "survey_question": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "time_horizon": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "fieldwork_period": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uncertainty": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "source_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "publication_permission": {
+            "enum": [
+              "unknown",
+              "internal_only",
+              "aggregates_only",
+              "public_permitted"
+            ]
+          },
+          "scenario_bounds": {
+            "type": "object",
+            "required": [
+              "min",
+              "max",
+              "justification"
+            ],
+            "properties": {
+              "min": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "max": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "justification": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            }
+          },
+          "simulation_use": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

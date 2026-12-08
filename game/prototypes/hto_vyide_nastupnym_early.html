@@ -1,0 +1,513 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Хто виїде наступним</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Unbounded:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: ліворуч мапа міста, праворуч умови та бюджет; нижче два графіки й сторінка з теорією */
+:root {
+  --bg: #EEF2F4;
+  --panel: #FFFFFF;
+  --ink: #12202B;
+  --muted: #566672;
+  --line: #D3DCE1;
+  --stay: #0F6E6E;
+  --gone: #C2255C;
+  --risk: #B7791F;
+  --good: #0F7A4B;
+  --bad: #B3261E;
+  --font-display: "Unbounded", "Onest", system-ui, sans-serif;
+  --font-body: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0D161C; --panel: #14212A; --ink: #E6EEF2; --muted: #93A5B0; --line: #263640;
+    --stay: #3CC4B8; --gone: #FF6B9A; --risk: #F2B84B; --good: #4CD08E; --bad: #FF8A80;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0D161C; --panel: #14212A; --ink: #E6EEF2; --muted: #93A5B0; --line: #263640;
+  --stay: #3CC4B8; --gone: #FF6B9A; --risk: #F2B84B; --good: #4CD08E; --bad: #FF8A80;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+}
+.wrap { max-width: 1080px; margin-inline: auto; padding-inline: 16px; padding-block: 24px 48px; display: grid; gap: 20px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(22px, 4.4vw, 34px); line-height: 1.15; letter-spacing: -0.01em; }
+h2 { font-family: var(--font-display); font-weight: 500; font-size: 17px; line-height: 1.25; }
+h3 { font-size: 15px; font-weight: 600; }
+p { margin: 0; }
+.lead { color: var(--muted); max-width: 62ch; margin-top: 10px; }
+.goal { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; font-size: 14px; }
+.goal span { display: inline-flex; gap: 8px; align-items: baseline; }
+.goal b { font-family: var(--font-mono); font-weight: 500; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-width: 0; }
+.main { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 16px; align-items: start; }
+@media (max-width: 860px) { .main { grid-template-columns: minmax(0, 1fr); } }
+canvas { display: block; width: 100%; }
+#net { aspect-ratio: 9 / 5; cursor: pointer; touch-action: manipulation; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; font-size: 13px; color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+.i-stay { background: var(--stay); }
+.i-gone { border: 2px solid var(--gone); }
+.i-risk { background: var(--stay); box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--risk); }
+.i-anchor { background: var(--stay); box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--ink); }
+.controls { display: grid; gap: 16px; }
+.slider { display: grid; gap: 4px; }
+.slider label { display: flex; justify-content: space-between; align-items: baseline; font-weight: 500; }
+.slider output { font-family: var(--font-mono); font-size: 14px; font-variant-numeric: tabular-nums; }
+input[type="range"] { width: 100%; accent-color: var(--stay); margin: 4px 0 0; }
+input[type="range"]:focus-visible, button:focus-visible, canvas:focus-visible { outline: 2px solid var(--stay); outline-offset: 3px; }
+.budget { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+.budget .row { display: flex; justify-content: space-between; font-size: 14px; }
+.budget .row b { font-family: var(--font-mono); font-weight: 500; font-variant-numeric: tabular-nums; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.bar > div { height: 100%; background: var(--stay); width: 0; transition: width .15s; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button {
+  font: inherit; font-weight: 500; color: var(--ink); background: transparent;
+  border: 1px solid var(--line); border-radius: 8px; padding: 9px 14px; cursor: pointer;
+}
+button:hover { border-color: var(--ink); }
+button.primary { background: var(--stay); border-color: var(--stay); color: var(--panel); flex: 1 1 140px; }
+button.primary:hover { filter: brightness(1.08); }
+button:disabled { opacity: .5; cursor: default; }
+.status { display: grid; gap: 6px; padding-top: 14px; border-top: 1px solid var(--line); }
+.stats { display: flex; gap: 20px; font-size: 13px; color: var(--muted); }
+.stats b { display: block; font-family: var(--font-mono); font-weight: 500; font-size: 20px; color: var(--ink); font-variant-numeric: tabular-nums; }
+.verdict { min-height: 4.6em; font-size: 14px; }
+.verdict strong { display: block; font-size: 16px; margin-bottom: 2px; }
+.verdict.win strong { color: var(--good); }
+.verdict.lose strong { color: var(--bad); }
+.charts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 700px) { .charts { grid-template-columns: minmax(0, 1fr); } }
+.charts p { color: var(--muted); font-size: 13px; margin: 4px 0 10px; }
+#curve, #hist { aspect-ratio: 17 / 9; }
+.theory { display: grid; gap: 14px; }
+.theory .cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+@media (max-width: 700px) { .theory .cols { grid-template-columns: minmax(0, 1fr); } }
+.theory .cols > div { display: grid; gap: 6px; align-content: start; }
+.theory p, .theory li { max-width: 68ch; }
+.theory ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; }
+.theory .src { font-size: 13px; color: var(--muted); }
+.theory .src li { list-style: none; margin-left: -18px; }
+.foot { font-size: 13px; color: var(--muted); }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Хто виїде наступним</h1>
+    <p class="lead">Невелике місто, де кожен вирішує, їхати чи залишитися, дивлячись на знайомих. Ви керуєте умовами та утримуєте кількох людей, і дивитеся, чи почнеться ланцюгова реакція.</p>
+    <div class="goal">
+      <span>Мета: залишити <b>≥ 70%</b> мешканців</span>
+      <span>Бюджет: <b>30</b> пунктів поверх поточних умов</span>
+      <span>Якорів: <b>5</b></span>
+    </div>
+  </header>
+
+  <section class="main">
+    <div class="card">
+      <canvas id="net" tabindex="0" role="img" aria-label="Мапа міста: 160 мешканців, згрупованих у 10 кіл знайомих. Клацніть по людині, щоб поставити якір."></canvas>
+      <div class="legend">
+        <span><i class="i-stay"></i>залишається</span>
+        <span><i class="i-gone"></i>виїхав</span>
+        <span><i class="i-risk"></i>готовий їхати вже першим</span>
+        <span><i class="i-anchor"></i>якір (ви його утримали)</span>
+      </div>
+    </div>
+
+    <div class="card controls">
+      <div class="slider"><label for="s0">Безпека <output id="o0" class="num">30</output></label><input id="s0" type="range" min="0" max="100" value="30"></div>
+      <div class="slider"><label for="s1">Зарплати <output id="o1" class="num">30</output></label><input id="s1" type="range" min="0" max="100" value="30"></div>
+      <div class="slider"><label for="s2">Житло <output id="o2" class="num">30</output></label><input id="s2" type="range" min="0" max="100" value="30"></div>
+      <div class="slider"><label for="s3">Робота <output id="o3" class="num">30</output></label><input id="s3" type="range" min="0" max="100" value="30"></div>
+
+      <div class="budget">
+        <div class="row"><span>Залишилось пунктів</span><b id="bleft">30</b></div>
+        <div class="bar"><div id="bbar"></div></div>
+        <div class="row"><span>Якорів залишилось</span><b id="aleft">5</b></div>
+      </div>
+
+      <div class="actions">
+        <button class="primary" id="run">Запустити</button>
+        <button id="reset">Скинути</button>
+        <button id="newcity">Нове місто</button>
+      </div>
+
+      <div class="status" aria-live="polite">
+        <div class="stats">
+          <div><b id="st-round">0</b>раунд</div>
+          <div><b id="st-left">0</b>виїхало</div>
+          <div><b id="st-pct">0%</b>частка</div>
+        </div>
+        <div class="verdict" id="verdict">Налаштуйте умови, поставте якорі та запустіть. Людей із жовтим кільцем уже сьогодні підштовхують їхати.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="charts">
+    <div class="card">
+      <h2>Де лежить точка перелому</h2>
+      <p>Скільки виїде, якщо підняти або опустити всі повзунки на однакову кількість пунктів. Крапка показує ваші поточні умови.</p>
+      <canvas id="curve" role="img" aria-label="Графік: частка тих, хто виїхав, залежно від зсуву умов"></canvas>
+    </div>
+    <div class="card">
+      <h2>Як розгорталася хвиля</h2>
+      <p>Частка тих, хто виїхав, по раундах останнього запуску.</p>
+      <canvas id="hist" role="img" aria-label="Графік: частка тих, хто виїхав, по раундах"></canvas>
+    </div>
+  </section>
+
+  <section class="card theory">
+    <h2>Теорія: порогова модель Грановеттера</h2>
+    <p>У кожної людини є поріг: частка інших, які вже зробили вибір, після якої вона робить такий самий. Один виїжджає, коли виїхав знайомий, інший чекає, поки поїде половина. У грі поріг залежить від умов життя, а «інші» оцінюються за її колом знайомих і трохи за містом загалом.</p>
+    <div class="cols">
+      <div>
+        <h3>Головна думка</h3>
+        <p>Результат залежить не від середнього настрою, а від розподілу порогів. Класичний приклад із першоджерела: 100 людей із порогами 0, 1, 2 … 99 виходять усі по ланцюжку. Якщо замінити людину з порогом 1 на людину з порогом 2, ланцюжок обривається на першому. Середнє майже те саме, підсумок протилежний.</p>
+        <p>Тому в грі важливі «перші» й «якорі»: інколи утримати кількох людей на початку дешевше, ніж покращувати життя для всіх.</p>
+      </div>
+      <div>
+        <h3>Що ми знаємо і чого не знаємо</h3>
+        <p>Причини міграції добре описані: це чинники «виштовхування» й «притягання». Менше відомо про те, як саме рішення поширюється серед знайомих і за яких умов воно стає лавиною. Саме на цю прогалину відповідає гра.</p>
+      </div>
+      <div>
+        <h3>Обмеження прототипу</h3>
+        <ul>
+          <li>Це ілюстрація механізму, а не прогноз того, скільки людей виїде.</li>
+          <li>Розподіл порогів, ваги чинників (безпека 35%, зарплати 25%, житло 20%, робота 20%) і спадна віддача умов задані умовно.</li>
+          <li>Мережа знайомств змодельована: 10 кіл по 16 людей і кілька зв'язків між колами.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Що зробити далі</h3>
+        <ul>
+          <li>Відкалібрувати частки «точно виїду / можливо / ні» та ваги чинників за опитуваннями міграційних намірів (KIIS, IOM, UNHCR).</li>
+          <li>Додати реальні дані по областях і міських громадах.</li>
+          <li>Перевірити модель на кількох типах мереж.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="src">
+      <h3>Джерела</h3>
+      <ul class="src">
+        <li>Granovetter, M. (1978). Threshold models of collective behavior. American Journal of Sociology, 83(6), 1420–1443.</li>
+        <li>Lee, E. S. (1966). A theory of migration. Demography, 3(1), 47–57.</li>
+        <li>Massey, D. S. et al. (1993). Theories of international migration: a review and appraisal. Population and Development Review, 19(3), 431–466.</li>
+      </ul>
+    </div>
+  </section>
+
+  <p class="foot">Прототип групового проєкту з соціології. KSE · Соціологія · Автори: [імена команди].</p>
+</div>
+
+<script>
+// ===== ENGINE: порогова модель Грановеттера =====
+var W = [0.35, 0.25, 0.20, 0.20]; // безпека, зарплата, житло, робота
+var N_CL = 10, PER = 16, N = N_CL * PER;
+
+function mulberry32(a) {
+  return function () {
+    a |= 0; a = (a + 0x6D2B79F5) | 0;
+    var t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function makePopulation(seed) {
+  var rnd = mulberry32(seed);
+  function gauss() {
+    var u = 0, v = 0;
+    while (u === 0) u = rnd();
+    while (v === 0) v = rnd();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  var agents = [], adj = [];
+  for (var c = 0; c < N_CL; c++) {
+    var cx = 0.1 + 0.8 * ((c % 5) / 4), cy = 0.27 + 0.46 * Math.floor(c / 5);
+    for (var k = 0; k < PER; k++) {
+      var ang = k * 2.39996 + c, rad = 0.012 + 0.058 * Math.sqrt((k + 0.5) / PER);
+      var r = rnd(), t;
+      if (r < 0.12) t = rnd() * 0.5;                 // «перші»: майже без порогу
+      else if (r < 0.22) t = 0.85 + rnd() * 0.45;     // «вкорінені»
+      else t = Math.min(1, Math.max(0.03, 0.5 + 0.2 * gauss()));
+      agents.push({
+        x: cx + rad * Math.cos(ang) * 1.0, y: cy + rad * Math.sin(ang) * 1.45,
+        c: c, t: t, sens: 0.6 + 0.8 * rnd()
+      });
+      adj.push([]);
+    }
+  }
+  function link(a, b) {
+    if (a === b || adj[a].indexOf(b) >= 0) return;
+    adj[a].push(b); adj[b].push(a);
+  }
+  for (var i = 0; i < N; i++) {
+    var base = agents[i].c * PER;
+    for (var m = 0; m < 3; m++) link(i, base + Math.floor(rnd() * PER));
+    if (rnd() < 0.18) {
+      var oc = Math.floor(rnd() * N_CL);
+      if (oc !== agents[i].c) link(i, oc * PER + Math.floor(rnd() * PER));
+    }
+  }
+  return { agents: agents, adj: adj };
+}
+
+function effThreshold(a, cond) {
+  var s = 0;
+  for (var j = 0; j < 4; j++) s += W[j] * 100 * Math.pow(Math.max(0, cond[j]) / 100, 0.7);
+  s = (s - 58) / 58;
+  return a.t + 0.9 * a.sens * s;
+}
+
+function newState(pop, cond, anchors) {
+  var eff = pop.agents.map(function (a) { return effThreshold(a, cond); });
+  return { eff: eff, left: new Uint8Array(N), anchors: anchors, round: 0, history: [0] };
+}
+
+function step(pop, st) {
+  var total = 0, i;
+  for (i = 0; i < N; i++) total += st.left[i];
+  var glob = total / N, go = [];
+  for (i = 0; i < N; i++) {
+    if (st.left[i] || st.anchors[i]) continue;
+    var nb = pop.adj[i], cnt = 0;
+    for (var q = 0; q < nb.length; q++) cnt += st.left[nb[q]];
+    var loc = nb.length ? cnt / nb.length : 0;
+    var expo = 0.85 * loc + 0.15 * glob;
+    if (st.eff[i] <= 0 || (expo > 0 && expo >= st.eff[i])) go.push(i);
+  }
+  for (var g = 0; g < go.length; g++) st.left[go[g]] = 1;
+  st.round++;
+  st.history.push((total + go.length) / N);
+  return go.length;
+}
+
+function simulate(pop, cond, anchors) {
+  var st = newState(pop, cond, anchors);
+  for (var r = 0; r < 60; r++) if (step(pop, st) === 0) break;
+  return st;
+}
+
+
+// ===== GAME =====
+var LW = 720, LH = 400;
+var BASE = 30, BUDGET = 150, MAX_ANCHORS = 5, GOAL = 0.30;
+var seed = 7, pop = makePopulation(seed);
+var cond = [BASE, BASE, BASE, BASE];
+var anchors = {};
+var st = null, timer = null, lastHistory = null, lastWin = null;
+var $ = function (id) { return document.getElementById(id); };
+var net = $('net'), curve = $('curve'), hist = $('hist');
+
+function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function fit(cv, w, h) {
+  var dpr = window.devicePixelRatio || 1;
+  var cw = cv.clientWidth || w, ch = cv.clientHeight || (cw * h / w);
+  cv.width = Math.round(cw * dpr); cv.height = Math.round(ch * dpr);
+  var ctx = cv.getContext('2d');
+  ctx.setTransform(cv.width / w, 0, 0, cv.height / h, 0, 0);
+  return ctx;
+}
+function anchorCount() { return Object.keys(anchors).length; }
+function sumCond() { return cond[0] + cond[1] + cond[2] + cond[3]; }
+
+function drawNet() {
+  var ctx = fit(net, LW, LH);
+  var ink = css('--ink'), stay = css('--stay'), gone = css('--gone'), risk = css('--risk'), line = css('--line'), panel = css('--panel');
+  ctx.clearRect(0, 0, LW, LH);
+  ctx.lineWidth = 1; ctx.strokeStyle = line;
+  ctx.beginPath();
+  for (var i = 0; i < N; i++) {
+    var nb = pop.adj[i];
+    for (var q = 0; q < nb.length; q++) {
+      var j = nb[q];
+      if (j > i) { ctx.moveTo(pop.agents[i].x * LW, pop.agents[i].y * LH); ctx.lineTo(pop.agents[j].x * LW, pop.agents[j].y * LH); }
+    }
+  }
+  ctx.stroke();
+  var eff = st ? st.eff : pop.agents.map(function (a) { return effThreshold(a, cond); });
+  for (var k = 0; k < N; k++) {
+    var a = pop.agents[k], x = a.x * LW, y = a.y * LH;
+    var isLeft = st && st.left[k], isAnchor = !!anchors[k];
+    if (isLeft) {
+      ctx.beginPath(); ctx.arc(x, y, 5, 0, 6.2832);
+      ctx.lineWidth = 2; ctx.strokeStyle = gone; ctx.stroke();
+      continue;
+    }
+    if (isAnchor) {
+      ctx.beginPath(); ctx.arc(x, y, 10, 0, 6.2832); ctx.lineWidth = 2.5; ctx.strokeStyle = ink; ctx.stroke();
+    } else if (!st && eff[k] <= 0) {
+      ctx.beginPath(); ctx.arc(x, y, 10, 0, 6.2832); ctx.lineWidth = 2.5; ctx.strokeStyle = risk; ctx.stroke();
+    }
+    ctx.beginPath(); ctx.arc(x, y, 6, 0, 6.2832); ctx.fillStyle = stay; ctx.fill();
+  }
+}
+
+function pctLeft(s) { return s.history[s.history.length - 1]; }
+
+function drawChart(cv, w, h, plot, opts) {
+  var ctx = fit(cv, w, h);
+  var ink = css('--ink'), muted = css('--muted'), line = css('--line'), stay = css('--stay'), gone = css('--gone');
+  var L = 40, R = 10, T = 10, B = 26;
+  var pw = w - L - R, ph = h - T - B;
+  ctx.clearRect(0, 0, w, h);
+  ctx.font = '10px ' + css('--font-mono'); ctx.textBaseline = 'middle';
+  function Y(v) { return T + ph * (1 - v); }
+  [0, 0.3, 1].forEach(function (v) {
+    ctx.strokeStyle = line; ctx.lineWidth = 1; ctx.setLineDash(v === 0.3 ? [4, 3] : []);
+    ctx.beginPath(); ctx.moveTo(L, Y(v)); ctx.lineTo(L + pw, Y(v)); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = v === 0.3 ? ink : muted; ctx.textAlign = 'right';
+    ctx.fillText(Math.round(v * 100) + '%', L - 6, Y(v));
+  });
+  plot(ctx, { L: L, T: T, pw: pw, ph: ph, Y: Y, ink: ink, muted: muted, stay: stay, gone: gone });
+}
+
+function drawCurve() {
+  var pts = [];
+  for (var d = -20; d <= 30; d += 2) {
+    var c = cond.map(function (v) { return Math.max(0, Math.min(100, v + d)); });
+    pts.push([d, pctLeft(simulate(pop, c, anchors))]);
+  }
+  drawChart(curve, 340, 180, function (ctx, g) {
+    function X(d) { return g.L + g.pw * (d + 20) / 50; }
+    ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'center'; ctx.fillStyle = g.muted;
+    [-20, 0, 30].forEach(function (d) { ctx.fillText((d > 0 ? '+' : '') + d, X(d), 176); });
+    ctx.strokeStyle = g.gone; ctx.lineWidth = 2; ctx.lineJoin = 'round';
+    ctx.beginPath();
+    pts.forEach(function (p, i) { if (i) ctx.lineTo(X(p[0]), g.Y(p[1])); else ctx.moveTo(X(p[0]), g.Y(p[1])); });
+    ctx.stroke();
+    var here = pctLeft(simulate(pop, cond, anchors));
+    ctx.beginPath(); ctx.arc(X(0), g.Y(here), 5, 0, 6.2832);
+    ctx.fillStyle = here <= GOAL ? g.stay : g.gone; ctx.fill();
+    ctx.lineWidth = 2; ctx.strokeStyle = css('--panel'); ctx.stroke();
+  });
+}
+
+function drawHist() {
+  drawChart(hist, 340, 180, function (ctx, g) {
+    var h = lastHistory || [0];
+    var n = Math.max(h.length - 1, 6);
+    function X(r) { return g.L + g.pw * r / n; }
+    ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'center'; ctx.fillStyle = g.muted;
+    ctx.fillText('0', X(0), 176); ctx.fillText(String(n), X(n), 176);
+    if (!lastHistory) {
+      ctx.textAlign = 'center'; ctx.fillStyle = g.muted; ctx.font = '12px ' + css('--font-body');
+      ctx.fillText('Запустіть симуляцію, щоб побачити хвилю', g.L + g.pw / 2, g.T + g.ph / 2);
+      return;
+    }
+    ctx.beginPath(); ctx.moveTo(X(0), g.Y(0));
+    h.forEach(function (v, r) { ctx.lineTo(X(r), g.Y(v)); });
+    ctx.lineTo(X(h.length - 1), g.Y(0)); ctx.closePath();
+    ctx.globalAlpha = 0.15; ctx.fillStyle = g.gone; ctx.fill(); ctx.globalAlpha = 1;
+    ctx.strokeStyle = g.gone; ctx.lineWidth = 2; ctx.lineJoin = 'round'; ctx.beginPath();
+    h.forEach(function (v, r) { if (r) ctx.lineTo(X(r), g.Y(v)); else ctx.moveTo(X(r), g.Y(v)); });
+    ctx.stroke();
+    var lastR = h.length - 1;
+    ctx.beginPath(); ctx.arc(X(lastR), g.Y(h[lastR]), 4, 0, 6.2832); ctx.fillStyle = g.gone; ctx.fill();
+  });
+}
+
+function updateUI() {
+  for (var j = 0; j < 4; j++) { $('s' + j).value = cond[j]; $('o' + j).textContent = cond[j]; }
+  var free = BUDGET - sumCond();
+  $('bleft').textContent = free;
+  $('bbar').style.width = Math.max(0, 100 * (1 - free / (BUDGET - 4 * BASE))) + '%';
+  $('aleft').textContent = MAX_ANCHORS - anchorCount();
+  var total = st ? st.left.reduce(function (a, b) { return a + b; }, 0) : 0;
+  $('st-round').textContent = st ? st.round : 0;
+  $('st-left').textContent = total;
+  $('st-pct').textContent = Math.round(100 * total / N) + '%';
+}
+
+function redrawAll() { drawNet(); drawCurve(); drawHist(); updateUI(); }
+
+function invalidate() {
+  if (timer) { clearInterval(timer); timer = null; }
+  st = null; lastHistory = null; lastWin = null;
+  $('run').disabled = false;
+  var v = $('verdict'); v.className = 'verdict';
+  v.textContent = 'Налаштуйте умови, поставте якорі та запустіть. Людей із жовтим кільцем уже сьогодні підштовхують їхати.';
+  redrawAll();
+}
+
+function finish() {
+  clearInterval(timer); timer = null;
+  $('run').disabled = false;
+  var share = pctLeft(st), win = share <= GOAL;
+  var first = Math.round(st.history[1] * N);
+  var v = $('verdict');
+  v.className = 'verdict ' + (win ? 'win' : 'lose');
+  var staying = Math.round((1 - share) * 100);
+  if (win) {
+    v.innerHTML = '<strong>Втримали: залишилось ' + staying + '%</strong>' +
+      (first ? 'У першому раунді виїхало ' + first + ', і хвиля зупинилась. Далі в кожної людини було забагато знайомих, які не їхали.' : 'Ніхто не мав причин їхати першим, тож хвиля не почалась.');
+  } else {
+    v.innerHTML = '<strong>Лавина: виїхало ' + Math.round(share * 100) + '%</strong>' +
+      'Почали ' + first + ' людей із найнижчим порогом, а далі кожен бачив, що їдуть знайомі. Спробуйте утримати перших якорями або підняти умови там, де вони впливають найсильніше.';
+  }
+  lastHistory = st.history.slice(); lastWin = win;
+  redrawAll();
+}
+
+function run() {
+  if (timer) return;
+  st = newState(pop, cond, anchors);
+  $('run').disabled = true;
+  lastHistory = null;
+  $('verdict').className = 'verdict'; $('verdict').textContent = 'Люди дивляться на знайомих…';
+  redrawAll();
+  timer = setInterval(function () {
+    var moved = step(pop, st);
+    if (moved === 0 || st.round >= 60) { finish(); } else { drawNet(); updateUI(); }
+  }, 420);
+}
+
+[0, 1, 2, 3].forEach(function (j) {
+  $('s' + j).addEventListener('input', function (e) {
+    var others = sumCond() - cond[j];
+    var max = Math.min(100, BUDGET - others);
+    var val = Math.min(+e.target.value, max);
+    cond[j] = val; e.target.value = val;
+    invalidate();
+  });
+});
+$('run').addEventListener('click', run);
+$('reset').addEventListener('click', function () { cond = [BASE, BASE, BASE, BASE]; anchors = {}; invalidate(); });
+$('newcity').addEventListener('click', function () { seed = seed * 7 + 13; pop = makePopulation(seed); anchors = {}; invalidate(); });
+
+net.addEventListener('click', function (e) {
+  var r = net.getBoundingClientRect();
+  var px = (e.clientX - r.left) * LW / r.width, py = (e.clientY - r.top) * LH / r.height;
+  var best = -1, bd = 16 * 16;
+  for (var i = 0; i < N; i++) {
+    var dx = pop.agents[i].x * LW - px, dy = pop.agents[i].y * LH - py, d = dx * dx + dy * dy;
+    if (d < bd) { bd = d; best = i; }
+  }
+  if (best < 0) return;
+  if (anchors[best]) delete anchors[best];
+  else if (anchorCount() < MAX_ANCHORS) anchors[best] = 1;
+  else return;
+  invalidate();
+});
+
+window.addEventListener('resize', redrawAll);
+if (window.matchMedia) {
+  var mq = window.matchMedia('(prefers-color-scheme: dark)');
+  if (mq.addEventListener) mq.addEventListener('change', redrawAll);
+}
+new MutationObserver(redrawAll).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(redrawAll);
+invalidate();
+</script>
+
+</body></html>
