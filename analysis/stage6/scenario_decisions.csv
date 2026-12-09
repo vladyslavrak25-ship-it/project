@@ -1,0 +1,8 @@
+scenario,city_input,reference,stress,unit,behavioral_evidence,decision
+base,reference_bundle,NA,NA,NA,not population baseline,proposed comparison
+alerts,alert_duration,1.503226,2.937195,hours/day,AUK CES table15 major security abroad +12.16 pp p<0.01; broad war threat not hours,include as scenario only
+blackout,scheduled_outage,9.58,14.1,hours/day,AUK CES table15 severe utilities abroad +5.21 pp p=0.050; combined heat and power >20h not same exposure,include as scenario only
+income,real_purchasing_power_change,0,-10.603448,percent,AUK CES table15 total loss internal +7.70 pp p=0.018; not CPI slope,include as scenario only
+rent,rent_change,0,30,percent,AUK CES table15 housing destruction internal +9.15 pp p<0.01; not rent increase,optional separate housing test
+education,education_access,NA,NA,ordinal,group relevance only; no calibrated response,profile/modifier
+social,social_support_availability,NA,NA,ordinal,static resource and network distinct; no calibrated response,profile/modifier

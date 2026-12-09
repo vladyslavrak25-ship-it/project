@@ -1,0 +1,43 @@
+{
+  "outages": {
+    "n": 15,
+    "p10": 7.6,
+    "p50": 9.58,
+    "p90": 14.1,
+    "mean": 10.562666666666667,
+    "min": 5.55,
+    "max": 19.47
+  },
+  "reach": {
+    "households": 129,
+    "members": 326,
+    "adult_members": 264,
+    "owned_adults": 202,
+    "rented_adults": 45,
+    "alternative_energy_adults": 81,
+    "adults_with_minors": 113,
+    "private_support_adults": 44,
+    "rent_amount_valid_households": 21,
+    "median_rent_uah": 10000,
+    "rent_income_ratio_valid_households": 16,
+    "median_rent_income_ratio": 0.31873015873015875
+  },
+  "digital_q393": {
+    "total_votes": 26222,
+    "stay": 11631,
+    "other_city": 3096,
+    "abroad": 3194,
+    "return": 3759,
+    "undecided": 4542
+  },
+  "contact_1551": {
+    "months": 60,
+    "all": 4483030,
+    "core": 2077893,
+    "jan_nov_2025": 290371,
+    "jan_nov_2026": 936134,
+    "all_category_rows_consistent": true
+  },
+  "real_purchasing_power_constant_income_pct": -10.603447558377665,
+  "scope": "Original local REACH 2025 reread with openpyxl, original scheduled outage CSV and Kyiv Digital ZIP reread with Python standard library. 1551 only saved monthly aggregates; CPI arithmetic from catalog. Not full replication, no individual records."
+}
