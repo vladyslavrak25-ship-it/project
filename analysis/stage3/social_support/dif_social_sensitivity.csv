@@ -1,0 +1,13 @@
+year,scope,predictor,outcome,exposed_move,exposed_other,reference_move,reference_other,OR,CI_low,CI_high,p_fisher
+2022,kyiv_idp,weak_belonging,defined,1,17,15,92,0.360784,0.044653,2.915054,0.464228
+2022,kyiv_idp,weak_belonging,all_declared,1,36,15,145,0.268519,0.034329,2.100305,0.314727
+2022,kyiv_idp,weak_belonging,stay_only,1,2,15,12,0.4,0.032259,4.959847,0.586207
+2022,kyiv_idp,sheltered_as_choice_reason,defined,8,48,8,63,1.3125,0.459532,3.748722,0.788531
+2022,kyiv_idp,sheltered_as_choice_reason,all_declared,8,61,8,123,2.016393,0.722071,5.630805,0.181927
+2022,kyiv_idp,sheltered_as_choice_reason,stay_only,8,3,8,11,3.666667,0.733361,18.332646,0.142429
+2023,kyiv_idp,weak_belonging,defined,7,24,33,107,0.945707,0.37388,2.392111,1
+2023,kyiv_idp,weak_belonging,all_declared,7,32,33,129,0.855114,0.346692,2.109131,0.826293
+2023,kyiv_idp,weak_belonging,stay_only,7,9,33,10,0.23569,0.069932,0.794343,0.026967
+2023,kyiv_idp,sheltered_as_choice_reason,defined,9,36,31,95,0.766129,0.332266,1.766516,0.682079
+2023,kyiv_idp,sheltered_as_choice_reason,all_declared,9,38,31,123,0.939728,0.411207,2.147557,1
+2023,kyiv_idp,sheltered_as_choice_reason,stay_only,9,0,31,19,Inf,,,0.04647
