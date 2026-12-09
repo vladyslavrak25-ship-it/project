@@ -1,6 +1,14 @@
 # Економіка — дані
-**Основні:** [КМІС — фінансовий стан 1994–2025](kiis_financial_1994_2025/), [Info Sapiens — зайнятість і добробут](info_sapiens_employment_2020_2026/), [ринок праці Києва](kyiv_labor_market/).
-**Спільні:** [Info Sapiens ВПО](../00_shared/info_sapiens_idps_2022_2026/), [ЦЕС — хвилі 1–5](../00_shared/), [LIWS — аналіз](../../analysis/safety/liws/).
-**Нові джерела (файли ще не отримано):** [Держстат — доходи/витрати 2021](https://stat.gov.ua/sites/default/files/2025-09/mic_doch_i_umovy_21.zip), [робоча сила 2021](https://stat.gov.ua/sites/default/files/2025-11/mic_poc_rob_syly_21_3.zip), [КМДА — архів праці](https://dprp.kyivcity.gov.ua/pokaznyky-rynku-pratsi-mista-kyieva), [Держстат — підприємства/ФОП](https://stat.gov.ua/uk/datasets/pokaznyky-diyalnosti-subyektiv-hospodaryuvannya), [ІСЦ](https://stat.gov.ua/uk/datasets/zminy-tsin-taryfiv-na-spozhyvchi-tovary-posluhy).
-**Доступ за умовами джерела:** [MOBILISE 856910](https://reshare.ukdataservice.ac.uk/856910/) — 14 MB data ZIP позначено Closed; [856667](https://reshare.ukdataservice.ac.uk/856667/) — дані у чаті, потрібна документація; [UNHCR IDP R2](https://microdata.worldbank.org/catalog/8288) — лише кодбук у нас; [CASE/КМІС](https://case-ukraine.com.ua/en/news/economic-opportunities-could-help-address-ukraine-s-emigration-problem-survey-results/) — опубліковані агрегати, сирі дані не знайдено.
-Не прирівнювати зайнятість до доходу, статистику фірм до намірів підприємців, повернення біженців до намірів киян. Остаточних ваг немає.
+- [КМІС — матеріальний стан 1994–2025](kiis_financial_1994_2025/): розподіл матеріального становища.
+- [Info Sapiens — зайнятість 2020–2026](info_sapiens_employment_2020_2026/): характеристики зайнятості.
+- [Ринок праці Києва](kyiv_labor_market/): 30 історичних XLSX + раніше збережений файл 2026.
+- [Ціни Києва](kyiv_prices/): 190 рядів 2021–2026 для сценаріїв купівельної спроможності.
+- [Підприємства](business_context/): резерв, 2015–2020; не вага бізнесу.
+- [Спільні джерела](../00_shared/): ЦЕС, Info Sapiens ВПО; [LIWS — аналіз](../../analysis/safety/liws/).
+- [Аудит отриманих даних](received_audit.md): конкретні змінні, розрахунки та межі.
+
+**Отримано, але не опубліковано:** мікродані Держстату доходів/витрат і робочої сили 2021 (права повторного поширення не підтверджено); UNHCR IDP R4, MOBILISE 856667 — ліцензійні масиви. Документація 856910 є, документація саме 856667 не отримана. Великий JSON підприємств та таблиця зарплат без географії залишені у вихідному архіві.
+
+**Доступ:** [MOBILISE 856910](https://reshare.ukdataservice.ac.uk/856910/) — 403; запит авторці надіслано 09.12.2026, доступ ще не підтверджено. [CASE/КМІС](https://case-ukraine.com.ua/en/news/economic-opportunities-could-help-address-ukraine-s-emigration-problem-survey-results/) — опубліковані агрегати, мікродані не отримано. Не чекати відповіді для наступної категорії.
+
+Первинний збір завершено; статистичний аналіз міграційної реакції та остаточні ваги попереду. Бізнес — кандидат на характеристику агента, не затверджений окремий повзунок.
