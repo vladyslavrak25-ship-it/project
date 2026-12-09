@@ -3,7 +3,7 @@ id,role,low,reference,high,unit,status,meaning
 "alert_duration","city_context","0.723812","1.503226","2.937195","hours/day","historical_quantiles","56 months Mar2022-Oct2026; use exact quantile or paired observed month separately"
 "scheduled_outage","city_context","7.6","9.58","14.1","hours/day","historical_quantiles","15 scheduled days in short crisis; not annual or personal exposure"
 "rent_change","city_context","-20","0","30","percent","scenario_assumption_pending_team","relative to June2026 observed 10473.75; renter budget only"
-"real_purchasing_power_change","city_context","-33.333333","0","0","percent","scenario_assumption_pending_team","illustrative downside from existing budget scenarios; use price/income inputs not additive CPI and rent"
+"real_purchasing_power_change","city_context","-33.333333","-10.603448","0","percent","scenario_assumption_pending_team","illustrative ordered values; reference fixed income under Jan-Oct 2026 price growth; not observed household income; avoid additive CPI and rent"
 "education_access","group_context","","","","ordinal_pending","unsupported_numeric","for relevant group only"
 "social_support_availability","household_context","","","","ordinal_pending","unsupported_numeric","do not convert receipt rate into probability of support under stress"
 "behavioral_response","model_assumption","","","","pending_model_scale","unsupported_numeric","zero-effect control; weak/strong after team agrees scale and mechanism"
