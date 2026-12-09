@@ -1,0 +1,4 @@
+outcome,n,events,parameters,McFadden_R2,converged,kyiv_n
+y,902,119,15,0.117069,True,153
+y_all,1141,119,15,0.101302,True,178
+y_nonreturn,260,119,15,0.129491,True,50
