@@ -1,0 +1,15 @@
+parameter_id,evidence_kind,value,unit,population,period,source,allowed_use,limitation
+scheduled_outage_p10,direct_empirical,7.6,hours/day,Kyiv queue schedules,2026-11-22/12-07,outage_scenarios.csv,crisis scenario anchor,15 scheduled days not actual exposure or annual distribution
+scheduled_outage_p50,direct_empirical,9.58,hours/day,Kyiv queue schedules,2026-11-22/12-07,outage_scenarios.csv,crisis scenario anchor,same restriction
+scheduled_outage_p90,direct_empirical,14.1,hours/day,Kyiv queue schedules,2026-11-22/12-07,outage_scenarios.csv,crisis scenario anchor,same restriction
+district_heating,direct_empirical,84.848485,percent,Kyiv REACH adult household members n264,2025-07/08,reach_utility_profiles.csv,agent heating type,clustered household sample; last winter
+alternative_energy_access,direct_empirical,30.681818,percent,Kyiv REACH adult household members n264,2025-07/08,reach_utility_profiles.csv,agent adaptation resource,regular access not continuous full autonomy
+electricity_issue_no_alternative,direct_empirical,22.348485,percent,Kyiv REACH adult household members n264,2025-07/08,reach_joint_utility_profiles.csv,agent vulnerability profile,household-level reports over prior 3 months
+electricity_other_interruptions_both,direct_empirical,18.939394,percent,Kyiv REACH adult household members n264,2025-07/08,reach_joint_utility_profiles.csv,paired disruption history,not simultaneous outage
+all_central_unavailable,external_proxy,30.627306,percent,KSE Kyiv online panel n542,2026-01-31,kse_crisis_profiles.csv,crisis scenario benchmark,nonprobability sample and specific event
+insufficient_reserves,external_proxy,57.380074,percent,KSE Kyiv online panel n542,2026-01-31,kse_crisis_profiles.csv,crisis scenario benchmark,self report not population calibration
+conditional_winter_relocation,external_proxy,18,percent,Slovo i Dilo Kyiv online panel n1200,2026-10-25/11-01,published_mobility_evidence.csv,conditional temporary relocation benchmark,not departure intention beyond city
+temporary_relocation_resource_constrained,external_proxy,33,percent,Slovo i Dilo Kyiv online panel n1200,2026-10-25/11-01,published_mobility_evidence.csv,resource constraint scenario benchmark,not actual move or city exit
+kiis_moved_other_settlement,external_proxy,1,percent,prior Kyiv residents currently in Ukraine,2026-01-23/29,published_mobility_evidence.csv,actual move comparison,not all residents or prospective intention
+auk_major_utility_abroad,external_proxy,5.21,percentage points,AUK female hypothetical choice sample,2025-01,auk_dce_destination_effects.csv,external benchmark,p=0.050 as published; not calibrated general effect
+utility_migration_beta,unsupported,,log odds per hour,all adult Kyiv residents,unknown,none,do not set as empirical coefficient,no matched hours and migration intention
