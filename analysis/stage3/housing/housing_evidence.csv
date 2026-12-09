@@ -7,4 +7,12 @@ housing_uncertain,31.343284,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy
 housing_missing,0.995025,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy,missingness audit,not agent characteristic
 housing_risk_OR,1.2,odds ratio,DIF Kyiv IDPs defined outcome n117 risk or secure,2023-02/03,external_proxy,exploratory comparison only,CI 0.365–3.946; not calibrated
 rent_response,,coefficient,all adult Kyiv residents,unknown,unsupported,no calibrated coefficient,do not infer from rent prices or eviction risk
-all_adult_tenure,,distribution,all adult Kyiv residents,unknown,unsupported,leave open,Cedos national and regional-centre data not city-specific
+adult_owned,76.515152,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,candidate marginal profile,clustered household members; not independent
+adult_rented,17.045455,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,candidate marginal profile,clustered household members; not independent
+adult_hosted_free,2.651515,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,candidate marginal profile,small cell
+adult_tenure_unknown_or_na,3.787879,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,missingness/other status,do not reclassify automatically
+adult_eviction_risk,4.924242,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,context profile,household-reported next six months; clustered
+adult_housing_damage,9.848485,percent,REACH Kyiv adult household members n264,2025-07/08,direct_empirical,context profile,current dwelling damaged since Feb 2022
+renter_median_rent,10000.000000,UAH/30days,REACH Kyiv rented households valid amount n21,2025-07/08,external_proxy,scenario anchor,rent of housing and/or land; small complete-case subset
+renter_median_rent_income,31.873016,percent,REACH Kyiv rented households valid pair n16,2025-07/08,external_proxy,scenario anchor,small complete-case subset; includes ratio over 100%
+renter_median_rent_exp,29.914530,percent,REACH Kyiv rented households valid pair n21,2025-07/08,external_proxy,scenario anchor,small complete-case subset
