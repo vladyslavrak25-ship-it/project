@@ -1,0 +1,2 @@
+# КМДА 1551 — агрегати 2022–2026
+[Першоджерело](https://data.1551.gov.ua/). 4 483 030 записів, 2026 до 08.12. Не унікальні аварії/люди; без дедуплікації; сирі адресні записи не публікуються. [Код](../../../analysis/infrastructure/1551/audit_1551.py) · [Повна методологія](https://github.com/vladyslavrak25-ship-it/project/tree/archive/pre-category-cleanup-2026-12-09/analysis/infrastructure/1551/README.md).

@@ -1,0 +1,2 @@
+# КМІС Omnibus 2025/09
+[Першоджерело](https://discuss-data.net/dataset/df2ad845-92b1-48c0-89a5-9cb19c150b19/) · Kyiv International Institute of Sociology / Discuss Data · ODC-By 1.0. Київ: oblast=2, область=3. k9 — гіпотетична еміграція, не фактичний намір залишити Київ. [Методологія](https://github.com/vladyslavrak25-ship-it/project/tree/archive/pre-category-cleanup-2026-12-09/analysis/safety/METHODS.md).
