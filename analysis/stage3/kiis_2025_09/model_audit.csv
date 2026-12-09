@@ -1,0 +1,7 @@
+model,n,events,parameters,weighted,McFadden_R2,iterations
+demography_unweighted,1003,171,5,0,0.135496,7
+demography_weighted,1003,171,5,1,0.129874,7
+k2v_unweighted,472,73,7,0,0.155920,8
+k2v_weighted,472,73,7,1,0.141720,7
+k3v_unweighted,474,89,7,0,0.137307,7
+k3v_weighted,474,89,7,1,0.149353,7

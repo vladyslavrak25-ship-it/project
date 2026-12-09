@@ -1,0 +1,15 @@
+scope,variable,level,n_asked,n_valid,n_yes,weighted_yes_pct_all,weighted_yes_pct_valid
+all,age_4gr,1,127,126,48,36.215793,36.410990
+all,age_4gr,2,236,227,59,23.588296,24.494293
+all,age_4gr,3,283,276,43,15.170344,15.962923
+all,age_4gr,4,377,374,21,5.976397,6.008110
+all,sex,1,392,382,106,28.198114,29.454144
+all,sex,2,631,621,65,10.157904,10.284119
+all,k2v,expect_attack,275,272,38,16.991700,17.244015
+all,k2v,half_half,154,153,25,17.148692,17.229604
+all,k2v,not_expect_attack,47,47,10,23.142448,23.142448
+all,k2v,unknown,34,31,6,25.190367,26.934359
+all,k3v,expect_attack,361,351,57,15.231962,15.986571
+all,k3v,half_half,81,81,25,34.540382,34.540382
+all,k3v,not_expect_attack,42,42,7,18.907684,18.907684
+all,k3v,unknown,29,26,3,13.557104,14.569487
