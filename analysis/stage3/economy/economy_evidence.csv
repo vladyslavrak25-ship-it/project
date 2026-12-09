@@ -1,0 +1,9 @@
+indicator,value,unit,population,period,kind,allowed_use,limitation
+financial_constraint,26.091281,percent,KIIS current Kyiv adults n1038,2025,direct_empirical,agent financial profile sensitivity,self-assessment; codes 1+2; weighted all; no official poverty threshold
+financial_constraint_working,23.268186,percent,Info Sapiens employment Kyiv-coded adults V5=1..3 n791,2025,external_proxy,conditional welfare profile,V6 current residence not explicit; overlapping omnibus
+financial_constraint_nonworking,48.832409,percent,Info Sapiens employment Kyiv-coded adults V5=1..3 n105,2025,external_proxy,conditional welfare profile,not ILO unemployment
+financial_constraint_pensioner,62.708195,percent,Info Sapiens employment Kyiv-coded adults V5=1..3 n254,2025,external_proxy,conditional welfare profile,not all Kyiv pensioners
+cpi_ytd,11.861137,percent,Kyiv city,2026-01/10,direct_empirical,historical price scenario anchor,not annual; no behavioural effect
+real_power_constant_income,-10.603448,percent,hypothetical fixed nominal income,2026-01/10,scenario_assumption,real income sensitivity,not observed household income
+income_uah,,UAH/month,current adult Kyiv residents,2025/26,unsupported,leave open,V47/V48 all missing in employment geo group
+economic_migration_response,,coefficient,current adult Kyiv residents,unknown,unsupported,scenario sensitivity only,no joint matched outcome

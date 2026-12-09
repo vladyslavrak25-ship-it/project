@@ -1,0 +1,8 @@
+nominal_income_change_pct,price_change_pct,real_purchasing_power_change_pct,status
+0,11.861137,-10.603448,observed_price_fixed_income_assumption
+0,10.000000,-9.090909,scenario_assumption
+0,20.000000,-16.666667,scenario_assumption
+10,20.000000,-8.333333,scenario_assumption
+-10,10.000000,-18.181818,scenario_assumption
+10,10.000000,0.000000,scenario_assumption
+-20,20.000000,-33.333333,scenario_assumption
