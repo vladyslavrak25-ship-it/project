@@ -1,0 +1,4 @@
+group,households,household_denominator,household_pct,adult_members,adult_denominator,adult_pct,children_in_age_band
+any_0_17,50,129,38.759690,113,264,42.803030,62
+age_3_5,9,129,6.976744,20,264,7.575758,9
+age_6_17,42,129,32.558140,94,264,35.606061,51
