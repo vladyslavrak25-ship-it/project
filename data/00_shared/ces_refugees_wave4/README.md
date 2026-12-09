@@ -1,0 +1,1 @@
+Source: Center for Economic Strategy / Info Sapiens, CES Refugees Survey, wave 4; https://zenodo.org/records/15104761. ODC-By 1.0. Original attribution/license PDF included. Population: refugees abroad, not current Kyiv residents.
