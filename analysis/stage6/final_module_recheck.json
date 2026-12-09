@@ -1,0 +1,170 @@
+{
+  "source_commit": "a3283f00a400a79ab0874f5f314036bb1e0b08cc",
+  "catalog": {
+    "registry": 71,
+    "profiles": 27,
+    "cells": 114,
+    "conditional": 8,
+    "scenarios": 9,
+    "unresolved": 12
+  },
+  "catalog_negative": [
+    {
+      "test": 1,
+      "rejected": true,
+      "reason": "unresolved value"
+    },
+    {
+      "test": 2,
+      "rejected": true,
+      "reason": "runtime evidence"
+    },
+    {
+      "test": 3,
+      "rejected": true,
+      "reason": "sum age_activity_joint"
+    },
+    {
+      "test": 4,
+      "rejected": true,
+      "reason": "scenario bounds"
+    }
+  ],
+  "schema_subset_check": {
+    "pass": true,
+    "method": "custom validator covering keywords used in current schema; not independent standards library"
+  },
+  "population_cases": 9,
+  "scenario_unit_tests": 13,
+  "integration_checks": [
+    {
+      "name": "actual marginal age_activity_joint",
+      "passed": true
+    },
+    {
+      "name": "actual marginal sex",
+      "passed": true
+    },
+    {
+      "name": "actual marginal welfare_info_sapiens",
+      "passed": true
+    },
+    {
+      "name": "actual marginal education",
+      "passed": true
+    },
+    {
+      "name": "actual marginal idp_source_defined",
+      "passed": true
+    },
+    {
+      "name": "actual marginal eviction_risk_adult_member",
+      "passed": true
+    },
+    {
+      "name": "actual marginal dwelling_damage_adult_member",
+      "passed": true
+    },
+    {
+      "name": "base 10000 maps, same IDs, no invented intent",
+      "passed": true
+    },
+    {
+      "name": "base preserves unknown reserve and no double-counting",
+      "passed": true
+    },
+    {
+      "name": "alerts 10000 maps, same IDs, no invented intent",
+      "passed": true
+    },
+    {
+      "name": "alerts preserves unknown reserve and no double-counting",
+      "passed": true
+    },
+    {
+      "name": "outage 10000 maps, same IDs, no invented intent",
+      "passed": true
+    },
+    {
+      "name": "outage preserves unknown reserve and no double-counting",
+      "passed": true
+    },
+    {
+      "name": "income 10000 maps, same IDs, no invented intent",
+      "passed": true
+    },
+    {
+      "name": "income preserves unknown reserve and no double-counting",
+      "passed": true
+    },
+    {
+      "name": "rent 10000 maps, same IDs, no invented intent",
+      "passed": true
+    },
+    {
+      "name": "rent preserves unknown reserve and no double-counting",
+      "passed": true
+    },
+    {
+      "name": "same population across paired scenarios",
+      "passed": true
+    },
+    {
+      "name": "different seed changes pairing",
+      "passed": true
+    },
+    {
+      "name": "rent positive only renters",
+      "passed": true
+    }
+  ],
+  "scenario_mapping_results": {
+    "base": {
+      "mapped": 10000,
+      "unknown_reserve": 151,
+      "mean_illustrative_uncovered_hours_known": 8.333579043559103,
+      "rent_shock_positive_count": 0,
+      "city_alert_hours": 1.503226,
+      "scheduled_outage": 9.58,
+      "purchasing_power_change_pct": 0
+    },
+    "alerts": {
+      "mapped": 10000,
+      "unknown_reserve": 151,
+      "mean_illustrative_uncovered_hours_known": 8.333579043559103,
+      "rent_shock_positive_count": 0,
+      "city_alert_hours": 2.937195,
+      "scheduled_outage": 9.58,
+      "purchasing_power_change_pct": 0
+    },
+    "outage": {
+      "mapped": 10000,
+      "unknown_reserve": 151,
+      "mean_illustrative_uncovered_hours_known": 12.853579043559993,
+      "rent_shock_positive_count": 0,
+      "city_alert_hours": 1.503226,
+      "scheduled_outage": 14.1,
+      "purchasing_power_change_pct": 0
+    },
+    "income": {
+      "mapped": 10000,
+      "unknown_reserve": 151,
+      "mean_illustrative_uncovered_hours_known": 8.333579043559103,
+      "rent_shock_positive_count": 0,
+      "city_alert_hours": 1.503226,
+      "scheduled_outage": 9.58,
+      "purchasing_power_change_pct": -10.603448
+    },
+    "rent": {
+      "mapped": 10000,
+      "unknown_reserve": 151,
+      "mean_illustrative_uncovered_hours_known": 8.333579043559103,
+      "rent_shock_positive_count": 1705,
+      "city_alert_hours": 1.503226,
+      "scheduled_outage": 9.58,
+      "purchasing_power_change_pct": null
+    }
+  },
+  "scope": "actual committed module function bodies executed after stripping export/import wrappers in JS; no Node CLI or raw-data regression replication; no math/engine/UI integration",
+  "status": "passed"
+}
