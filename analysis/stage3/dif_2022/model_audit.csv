@@ -1,0 +1,17 @@
+year,outcome,model,n,events,parameters,pseudo_R2
+2022,y,core,433,50,7,0.096144
+2022,y,anxiety,412,46,5,0.072385
+2022,y,sheltered,436,50,5,0.068411
+2022,y,unsafe,383,45,5,0.068894
+2022,y,no_local_friends,436,50,5,0.067126
+2022,y_all,core,596,50,7,0.088559
+2022,y_all,anxiety,563,46,5,0.069310
+2022,y_all,sheltered,600,50,5,0.070980
+2022,y_all,unsafe,521,45,5,0.066752
+2022,y_all,no_local_friends,600,50,5,0.065119
+2023,y,core,471,72,7,0.111662
+2023,y,anxiety,452,66,5,0.118842
+2023,y,sheltered,471,72,5,0.111005
+2023,y_all,core,601,72,7,0.095355
+2023,y_all,anxiety,578,66,5,0.099324
+2023,y_all,sheltered,601,72,5,0.094132
