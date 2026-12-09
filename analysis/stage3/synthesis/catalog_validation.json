@@ -16,5 +16,38 @@
     "no_runtime_evidence_coefficients": true
   },
   "executed": "JavaScript structural checks on generated object, not original-data or simulation validation",
-  "status": "passed"
+  "status": "passed",
+  "persisted_catalog_check": {
+    "counts": {
+      "registry": 71,
+      "profiles": 27,
+      "cells": 114,
+      "conditional": 8,
+      "scenarios": 9,
+      "unresolved": 12
+    },
+    "negative_tests": [
+      {
+        "test": 1,
+        "rejected": true,
+        "reason": "unresolved value"
+      },
+      {
+        "test": 2,
+        "rejected": true,
+        "reason": "runtime evidence"
+      },
+      {
+        "test": 3,
+        "rejected": true,
+        "reason": "sum age_activity_joint"
+      },
+      {
+        "test": 4,
+        "rejected": true,
+        "reason": "scenario bounds"
+      }
+    ],
+    "executed": "same JS validator functions on JSON reread from committed file; Node CLI and full JSON Schema validation not run"
+  }
 }
