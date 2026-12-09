@@ -1,0 +1,13 @@
+variable,category,n_households,household_denominator,household_pct,n_adults,adult_denominator,adult_pct
+K_6_occupancy_arrang,owned_property,94,129,72.868217,202,264,76.515152
+K_6_occupancy_arrang,rented,26,129,20.155039,45,264,17.045455
+K_6_occupancy_arrang,hosted_for_free,4,129,3.100775,7,264,2.651515
+K_6_occupancy_arrang,not_applicable_or_blank,4,129,3.100775,9,264,3.409091
+K_6_occupancy_arrang,do_not_know,1,129,0.775194,1,264,0.378788
+K_7_evict_risk,yes,6,129,4.651163,13,264,4.924242
+K_7_evict_risk,no,111,129,86.046512,223,264,84.469697
+K_7_evict_risk,do_not_know,11,129,8.527132,26,264,9.848485
+K_7_evict_risk,not_applicable_or_blank,1,129,0.775194,2,264,0.757576
+K_10_shelter_damage,yes,11,129,8.527132,26,264,9.848485
+K_10_shelter_damage,no,117,129,90.697674,236,264,89.393939
+K_10_shelter_damage,not_applicable_or_blank,1,129,0.775194,2,264,0.757576
