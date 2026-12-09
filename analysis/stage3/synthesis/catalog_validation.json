@@ -1,0 +1,20 @@
+{
+  "catalog_version": "2.0.0-handoff",
+  "source_commit": "75d42e83856a368d7b1e0e0d69a01f991b741801",
+  "checks": {
+    "registry_records": 71,
+    "unique_registry_ids": true,
+    "unsupported_null": true,
+    "profile_partitions": 27,
+    "profile_cells": 114,
+    "profile_counts_and_probability_sums": true,
+    "conditional_rows": 8,
+    "conditional_counts_and_pct": true,
+    "scenarios": 9,
+    "scenario_bounds_valid": true,
+    "unresolved_slots": 12,
+    "no_runtime_evidence_coefficients": true
+  },
+  "executed": "JavaScript structural checks on generated object, not original-data or simulation validation",
+  "status": "passed"
+}

@@ -1,0 +1,208 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 3 data handoff v2",
+  "type": "object",
+  "required": [
+    "project_id",
+    "catalog_version",
+    "simulation_target",
+    "evidence_registry",
+    "profiles",
+    "conditional_targets",
+    "scenarios",
+    "unresolved",
+    "implementation"
+  ],
+  "properties": {
+    "catalog_version": {
+      "const": "2.0.0-handoff"
+    },
+    "simulation_target": {
+      "type": "object",
+      "required": [
+        "is_forecast",
+        "time_horizon"
+      ],
+      "properties": {
+        "is_forecast": {
+          "const": false
+        },
+        "time_horizon": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "evidence_registry": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "parameter_id",
+          "evidence_kind",
+          "value",
+          "runtime_eligible"
+        ],
+        "properties": {
+          "evidence_kind": {
+            "enum": [
+              "direct_empirical",
+              "external_proxy",
+              "scenario_assumption",
+              "unsupported"
+            ]
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "runtime_eligible": {
+            "const": false
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "evidence_kind": {
+                  "const": "unsupported"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "value": {
+                  "type": "null"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "unit",
+          "source",
+          "denominator",
+          "cells"
+        ],
+        "properties": {
+          "denominator": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "cells": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "category",
+                "n",
+                "probability"
+              ],
+              "properties": {
+                "category": {
+                  "type": "string"
+                },
+                "n": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "probability": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "low",
+          "reference",
+          "high",
+          "requires_explicit_selection"
+        ],
+        "properties": {
+          "low": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "reference": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "high": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "requires_explicit_selection": {
+            "const": true
+          }
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "value",
+          "runtime_eligible"
+        ],
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "runtime_eligible": {
+            "const": false
+          }
+        }
+      }
+    },
+    "implementation": {
+      "type": "object",
+      "required": [
+        "allow_implicit_defaults",
+        "allow_proxy_as_coefficient",
+        "requires_team_approval"
+      ],
+      "properties": {
+        "allow_implicit_defaults": {
+          "const": false
+        },
+        "allow_proxy_as_coefficient": {
+          "const": false
+        },
+        "requires_team_approval": {
+          "const": true
+        }
+      }
+    }
+  }
+}

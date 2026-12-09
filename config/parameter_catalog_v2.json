@@ -1,0 +1,2549 @@
+{
+  "project_id": "khto_vyyide_nastupnym",
+  "catalog_version": "2.0.0-handoff",
+  "generated_date": "2026-12-09",
+  "source_commit": "75d42e83856a368d7b1e0e0d69a01f991b741801",
+  "status": "stage3_data_handoff_ready_not_simulation_calibrated",
+  "supersedes": "config/parameter_catalog_v1.json (historical draft preserved)",
+  "simulation_target": {
+    "geography": "Kyiv City, Ukraine",
+    "population": "current adult residents (18+), including IDPs",
+    "outcome": "formed intention to leave city; not actual movement",
+    "time_horizon": null,
+    "destination_split": null,
+    "is_forecast": false
+  },
+  "evidence_registry": [
+    {
+      "category": "economy",
+      "parameter_id": "financial_constraint",
+      "evidence_kind": "direct_empirical",
+      "value": 26.091281,
+      "unit": "percent",
+      "population": "KIIS current Kyiv adults n1038",
+      "period": "2025",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "agent financial profile sensitivity",
+      "limitation": "self-assessment; codes 1+2; weighted all; no official poverty threshold",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "financial_constraint_working",
+      "evidence_kind": "external_proxy",
+      "value": 23.268186,
+      "unit": "percent",
+      "population": "Info Sapiens employment Kyiv-coded adults V5=1..3 n791",
+      "period": "2025",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "conditional welfare profile",
+      "limitation": "V6 current residence not explicit; overlapping omnibus",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "financial_constraint_nonworking",
+      "evidence_kind": "external_proxy",
+      "value": 48.832409,
+      "unit": "percent",
+      "population": "Info Sapiens employment Kyiv-coded adults V5=1..3 n105",
+      "period": "2025",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "conditional welfare profile",
+      "limitation": "not ILO unemployment",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "financial_constraint_pensioner",
+      "evidence_kind": "external_proxy",
+      "value": 62.708195,
+      "unit": "percent",
+      "population": "Info Sapiens employment Kyiv-coded adults V5=1..3 n254",
+      "period": "2025",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "conditional welfare profile",
+      "limitation": "not all Kyiv pensioners",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "cpi_ytd",
+      "evidence_kind": "direct_empirical",
+      "value": 11.861137,
+      "unit": "percent",
+      "population": "Kyiv city",
+      "period": "2026-01/10",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "historical price scenario anchor",
+      "limitation": "not annual; no behavioural effect",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "real_power_constant_income",
+      "evidence_kind": "scenario_assumption",
+      "value": -10.603448,
+      "unit": "percent",
+      "population": "hypothetical fixed nominal income",
+      "period": "2026-01/10",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "real income sensitivity",
+      "limitation": "not observed household income",
+      "handoff_status": "proposal_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "income_uah",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "UAH/month",
+      "population": "current adult Kyiv residents",
+      "period": "2025/26",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "leave open",
+      "limitation": "V47/V48 all missing in employment geo group",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "economy",
+      "parameter_id": "economic_migration_response",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "coefficient",
+      "population": "current adult Kyiv residents",
+      "period": "unknown",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/economy/economy_evidence.csv",
+      "methodology_file": "analysis/stage3/economy/README.md",
+      "allowed_use": "scenario sensitivity only",
+      "limitation": "no joint matched outcome",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "one_room_rent",
+      "evidence_kind": "direct_empirical",
+      "value": 10473.75,
+      "unit": "UAH/month",
+      "population": "Kyiv city",
+      "period": "2026-06",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "nominal scenario reference",
+      "limitation": "not individual rent nor December 2026 baseline",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "rent_change_yoy",
+      "evidence_kind": "direct_empirical",
+      "value": 7.12379,
+      "unit": "percent",
+      "population": "Kyiv city",
+      "period": "2025-06/2026-06",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "historical context",
+      "limitation": "not behavioural response",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "housing_risk",
+      "evidence_kind": "external_proxy",
+      "value": 53.233831,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n201",
+      "period": "2023-02/03",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "IDP sensitivity only",
+      "limitation": "not all Kyiv adults",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "housing_secure",
+      "evidence_kind": "external_proxy",
+      "value": 14.427861,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n201",
+      "period": "2023-02/03",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "IDP sensitivity only",
+      "limitation": "not all Kyiv adults",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "housing_uncertain",
+      "evidence_kind": "external_proxy",
+      "value": 31.343284,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n201",
+      "period": "2023-02/03",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "IDP sensitivity only",
+      "limitation": "unknown distinct from risk",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "housing_missing",
+      "evidence_kind": "external_proxy",
+      "value": 0.995025,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n201",
+      "period": "2023-02/03",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "missingness audit",
+      "limitation": "not agent characteristic",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "housing_risk_OR",
+      "evidence_kind": "external_proxy",
+      "value": 1.2,
+      "unit": "odds ratio",
+      "population": "DIF Kyiv IDPs defined outcome n117 risk or secure",
+      "period": "2023-02/03",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "exploratory comparison only",
+      "limitation": "CI 0.365–3.946; not calibrated",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "rent_response",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "coefficient",
+      "population": "all adult Kyiv residents",
+      "period": "unknown",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "no calibrated coefficient",
+      "limitation": "do not infer from rent prices or eviction risk",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_owned",
+      "evidence_kind": "direct_empirical",
+      "value": 76.515152,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "candidate marginal profile",
+      "limitation": "clustered household members; not independent",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_rented",
+      "evidence_kind": "direct_empirical",
+      "value": 17.045455,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "candidate marginal profile",
+      "limitation": "clustered household members; not independent",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_hosted_free",
+      "evidence_kind": "direct_empirical",
+      "value": 2.651515,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "candidate marginal profile",
+      "limitation": "small cell",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_tenure_unknown_or_na",
+      "evidence_kind": "direct_empirical",
+      "value": 3.787879,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "missingness/other status",
+      "limitation": "do not reclassify automatically",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_eviction_risk",
+      "evidence_kind": "direct_empirical",
+      "value": 4.924242,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "context profile",
+      "limitation": "household-reported next six months; clustered",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "adult_housing_damage",
+      "evidence_kind": "direct_empirical",
+      "value": 9.848485,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "context profile",
+      "limitation": "current dwelling damaged since Feb 2022",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "renter_median_rent",
+      "evidence_kind": "external_proxy",
+      "value": 10000,
+      "unit": "UAH/30days",
+      "population": "REACH Kyiv rented households valid amount n21",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "scenario anchor",
+      "limitation": "rent of housing and/or land; small complete-case subset",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "renter_median_rent_income",
+      "evidence_kind": "external_proxy",
+      "value": 31.873016,
+      "unit": "percent",
+      "population": "REACH Kyiv rented households valid pair n16",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "scenario anchor",
+      "limitation": "small complete-case subset; includes ratio over 100%",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "housing",
+      "parameter_id": "renter_median_rent_exp",
+      "evidence_kind": "external_proxy",
+      "value": 29.91453,
+      "unit": "percent",
+      "population": "REACH Kyiv rented households valid pair n21",
+      "period": "2025-07/08",
+      "original_source_reference": "see category README",
+      "evidence_file": "analysis/stage3/housing/housing_evidence.csv",
+      "methodology_file": "analysis/stage3/housing/README.md",
+      "allowed_use": "scenario anchor",
+      "limitation": "small complete-case subset",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "alert_hours_daily",
+      "evidence_kind": "direct_empirical",
+      "value": 1.503226,
+      "unit": "hours/day",
+      "population": "Kyiv city calendar months",
+      "period": "see_source",
+      "original_source_reference": "alert_scenarios.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "central historical median",
+      "limitation": "not personal risk or migration effect",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "alert_hours_daily_p10",
+      "evidence_kind": "direct_empirical",
+      "value": 0.723812,
+      "unit": "hours/day",
+      "population": "Kyiv city calendar months",
+      "period": "see_source",
+      "original_source_reference": "alert_scenarios.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "low historical anchor",
+      "limitation": "not forecast",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "alert_hours_daily_p90",
+      "evidence_kind": "direct_empirical",
+      "value": 2.937195,
+      "unit": "hours/day",
+      "population": "Kyiv city calendar months",
+      "period": "see_source",
+      "original_source_reference": "alert_scenarios.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "high historical anchor",
+      "limitation": "not forecast",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "alert_paired_scenarios",
+      "evidence_kind": "scenario_assumption",
+      "value": null,
+      "unit": "paired observed month",
+      "population": "Kyiv city",
+      "period": "see_source",
+      "original_source_reference": "alert_scenarios.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "select low central high observed profiles",
+      "limitation": "nearest month to duration quantile; not independent controls",
+      "handoff_status": "proposal_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "subjective_safety",
+      "evidence_kind": "direct_empirical",
+      "value": 4.4,
+      "unit": "score out of 10",
+      "population": "Kyiv adults Rating May 2026 n1200",
+      "period": "see_source",
+      "original_source_reference": "archive METHODS.md",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "context benchmark",
+      "limitation": "previous published extraction not reverified this pass",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "conditional_exit_2023",
+      "evidence_kind": "external_proxy",
+      "value": 17,
+      "unit": "percent",
+      "population": "Kyiv adults IRI 2023 n800",
+      "period": "see_source",
+      "original_source_reference": "iri_kyiv_published_outcomes.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "conditional deterioration benchmark",
+      "limitation": "rounded sum of three destinations not baseline",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "conditional_exit_2024",
+      "evidence_kind": "external_proxy",
+      "value": 19,
+      "unit": "percent",
+      "population": "Kyiv adults IRI 2024 n800",
+      "period": "see_source",
+      "original_source_reference": "iri_kyiv_published_outcomes.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "conditional deterioration benchmark",
+      "limitation": "rounded sum of three destinations not baseline",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "conditional_abroad_2024",
+      "evidence_kind": "external_proxy",
+      "value": 6,
+      "unit": "percent",
+      "population": "Kyiv adults IRI 2024 n800",
+      "period": "see_source",
+      "original_source_reference": "iri_kyiv_published_outcomes.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "conditional emigration benchmark",
+      "limitation": "not present intention",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "hypothetical_citizenship_kyiv",
+      "evidence_kind": "external_proxy",
+      "value": 25.944155,
+      "unit": "percent all asked",
+      "population": "Kyiv KIIS 2025 n111",
+      "period": "see_source",
+      "original_source_reference": "stage3/kiis_2025_09/baseline.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "hypothetical high-access benchmark",
+      "limitation": "not general intention",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "auk_major_security_abroad",
+      "evidence_kind": "external_proxy",
+      "value": 12.16,
+      "unit": "percentage points",
+      "population": "Ukraine women 18-60 AUK DCE",
+      "period": "see_source",
+      "original_source_reference": "auk_dce_destination_effects.csv",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "separate hypothetical choice benchmark",
+      "limitation": "not transferable effect or causal weight for all Kyiv adults",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "safety",
+      "parameter_id": "security_migration_beta",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "log odds per unit",
+      "population": "Kyiv adults",
+      "period": "see_source",
+      "original_source_reference": "none",
+      "evidence_file": "analysis/stage3/safety/safety_evidence.csv",
+      "methodology_file": "analysis/stage3/safety/README.md",
+      "allowed_use": "do not set as empirical coefficient",
+      "limitation": "no matched exposure and intention",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "scheduled_outage_p10",
+      "evidence_kind": "direct_empirical",
+      "value": 7.6,
+      "unit": "hours/day",
+      "population": "Kyiv queue schedules",
+      "period": "2026-11-22/12-07",
+      "original_source_reference": "outage_scenarios.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "crisis scenario anchor",
+      "limitation": "15 scheduled days not actual exposure or annual distribution",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "scheduled_outage_p50",
+      "evidence_kind": "direct_empirical",
+      "value": 9.58,
+      "unit": "hours/day",
+      "population": "Kyiv queue schedules",
+      "period": "2026-11-22/12-07",
+      "original_source_reference": "outage_scenarios.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "crisis scenario anchor",
+      "limitation": "same restriction",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "scheduled_outage_p90",
+      "evidence_kind": "direct_empirical",
+      "value": 14.1,
+      "unit": "hours/day",
+      "population": "Kyiv queue schedules",
+      "period": "2026-11-22/12-07",
+      "original_source_reference": "outage_scenarios.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "crisis scenario anchor",
+      "limitation": "same restriction",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "district_heating",
+      "evidence_kind": "direct_empirical",
+      "value": 84.848485,
+      "unit": "percent",
+      "population": "Kyiv REACH adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_utility_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "agent heating type",
+      "limitation": "clustered household sample; last winter",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "alternative_energy_access",
+      "evidence_kind": "direct_empirical",
+      "value": 30.681818,
+      "unit": "percent",
+      "population": "Kyiv REACH adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_utility_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "agent adaptation resource",
+      "limitation": "regular access not continuous full autonomy",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "electricity_issue_no_alternative",
+      "evidence_kind": "direct_empirical",
+      "value": 22.348485,
+      "unit": "percent",
+      "population": "Kyiv REACH adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_joint_utility_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "agent vulnerability profile",
+      "limitation": "household-level reports over prior 3 months",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "electricity_other_interruptions_both",
+      "evidence_kind": "direct_empirical",
+      "value": 18.939394,
+      "unit": "percent",
+      "population": "Kyiv REACH adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_joint_utility_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "paired disruption history",
+      "limitation": "not simultaneous outage",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "all_central_unavailable",
+      "evidence_kind": "external_proxy",
+      "value": 30.627306,
+      "unit": "percent",
+      "population": "KSE Kyiv online panel n542",
+      "period": "2026-01-31",
+      "original_source_reference": "kse_crisis_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "crisis scenario benchmark",
+      "limitation": "nonprobability sample and specific event",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "insufficient_reserves",
+      "evidence_kind": "external_proxy",
+      "value": 57.380074,
+      "unit": "percent",
+      "population": "KSE Kyiv online panel n542",
+      "period": "2026-01-31",
+      "original_source_reference": "kse_crisis_profiles.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "crisis scenario benchmark",
+      "limitation": "self report not population calibration",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "conditional_winter_relocation",
+      "evidence_kind": "external_proxy",
+      "value": 18,
+      "unit": "percent",
+      "population": "Slovo i Dilo Kyiv online panel n1200",
+      "period": "2026-10-25/11-01",
+      "original_source_reference": "published_mobility_evidence.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "conditional temporary relocation benchmark",
+      "limitation": "not departure intention beyond city",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "temporary_relocation_resource_constrained",
+      "evidence_kind": "external_proxy",
+      "value": 33,
+      "unit": "percent",
+      "population": "Slovo i Dilo Kyiv online panel n1200",
+      "period": "2026-10-25/11-01",
+      "original_source_reference": "published_mobility_evidence.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "resource constraint scenario benchmark",
+      "limitation": "not actual move or city exit",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "kiis_moved_other_settlement",
+      "evidence_kind": "external_proxy",
+      "value": 1,
+      "unit": "percent",
+      "population": "prior Kyiv residents currently in Ukraine",
+      "period": "2026-01-23/29",
+      "original_source_reference": "published_mobility_evidence.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "actual move comparison",
+      "limitation": "not all residents or prospective intention",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "auk_major_utility_abroad",
+      "evidence_kind": "external_proxy",
+      "value": 5.21,
+      "unit": "percentage points",
+      "population": "AUK female hypothetical choice sample",
+      "period": "2025-01",
+      "original_source_reference": "auk_dce_destination_effects.csv",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "external benchmark",
+      "limitation": "p=0.050 as published; not calibrated general effect",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "infrastructure",
+      "parameter_id": "utility_migration_beta",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "log odds per hour",
+      "population": "all adult Kyiv residents",
+      "period": "unknown",
+      "original_source_reference": "none",
+      "evidence_file": "analysis/stage3/infrastructure/infrastructure_evidence.csv",
+      "methodology_file": "analysis/stage3/infrastructure/README.md",
+      "allowed_use": "do not set as empirical coefficient",
+      "limitation": "no matched hours and migration intention",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "adult_higher_education",
+      "evidence_kind": "direct_empirical",
+      "value": 55.908173,
+      "unit": "percent",
+      "population": "Info Sapiens adult Kyiv n1323",
+      "period": "2025",
+      "original_source_reference": "../info_sapiens/profiles.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "agent education profile",
+      "limitation": "weighted marginal; not migration effect",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "adult_student",
+      "evidence_kind": "direct_empirical",
+      "value": 3.84211,
+      "unit": "percent",
+      "population": "Info Sapiens adult Kyiv n1323",
+      "period": "2025",
+      "original_source_reference": "../info_sapiens/profiles.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "agent activity profile",
+      "limitation": "source main activity student only",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "adult_in_hh_with_minors",
+      "evidence_kind": "direct_empirical",
+      "value": 42.80303,
+      "unit": "percent",
+      "population": "REACH Kyiv adult members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_child_profiles.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "household education relevance",
+      "limitation": "not necessarily parents; clustered",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "adult_in_hh_with_school_age",
+      "evidence_kind": "direct_empirical",
+      "value": 35.606061,
+      "unit": "percent",
+      "population": "REACH Kyiv adult members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_child_profiles.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "household education relevance",
+      "limitation": "age 6-17 is proxy not enrollment",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "youth_kyiv_leave_wish",
+      "evidence_kind": "external_proxy",
+      "value": 17.919075,
+      "unit": "percent",
+      "population": "UNDP Rating Kyiv age14-35",
+      "period": "2025-09",
+      "original_source_reference": "youth_subgroups.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "youth benchmark",
+      "limitation": "Q21 desire not plan; includes minors",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "youth_kyiv_emigrate_wish",
+      "evidence_kind": "external_proxy",
+      "value": 26.589595,
+      "unit": "percent",
+      "population": "UNDP Rating Kyiv age14-35",
+      "period": "2025-09",
+      "original_source_reference": "youth_subgroups.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "youth benchmark",
+      "limitation": "Q24 desire not plan; includes minors",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "youth_education_motive",
+      "evidence_kind": "external_proxy",
+      "value": 8.013356,
+      "unit": "percent",
+      "population": "Ukraine youth wanting emigrate Q25 table base reconstructed 599",
+      "period": "2025-09",
+      "original_source_reference": "youth_subgroups.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "conditional motive context",
+      "limitation": "published report differs 7% n595; not weight",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "child_education_risk_ols",
+      "evidence_kind": "external_proxy",
+      "value": 0.091,
+      "unit": "score point per predictor point",
+      "population": "AUK women 18-60 n2018",
+      "period": "2025-01",
+      "original_source_reference": "../../education/auk_2025_selected_ols.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "qualitative scenario sensitivity",
+      "limitation": "1-7 score not probability; association",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "education_need_adjusted_or",
+      "evidence_kind": "external_proxy",
+      "value": 1.084818,
+      "unit": "odds ratio",
+      "population": "DIF IDPs six cities n368",
+      "period": "2023-02/03",
+      "original_source_reference": "dif_education_adjusted.csv",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "exploratory association",
+      "limitation": "CI 0.563-2.092; not all Kyiv adults",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "education",
+      "parameter_id": "education_response",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "coefficient",
+      "population": "all adult Kyiv residents",
+      "period": "unknown",
+      "original_source_reference": "none",
+      "evidence_file": "analysis/stage3/education/education_evidence.csv",
+      "methodology_file": "analysis/stage3/education/README.md",
+      "allowed_use": "do not use empirical coefficient",
+      "limitation": "no matched representative outcome",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "private_financial_support",
+      "evidence_kind": "direct_empirical",
+      "value": 16.666667,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_social_profiles.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "household resource profile",
+      "limitation": "receipt last 30 days; not network degree",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "social_interaction_threat",
+      "evidence_kind": "direct_empirical",
+      "value": 16.666667,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_social_profiles.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "social constraint profile",
+      "limitation": "household reports past 3 months; not general isolation",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "aid_barriers",
+      "evidence_kind": "direct_empirical",
+      "value": 23.863636,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_social_profiles.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "resource access profile",
+      "limitation": "past 12 months; no attempt kept separate",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "aid_received",
+      "evidence_kind": "direct_empirical",
+      "value": 28.409091,
+      "unit": "percent",
+      "population": "REACH Kyiv adult household members n264",
+      "period": "2025-07/08",
+      "original_source_reference": "reach_social_profiles.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "resource profile",
+      "limitation": "past 12 months; not independent of need",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "social_cohesion_city",
+      "evidence_kind": "direct_empirical",
+      "value": -8,
+      "unit": "index percentage points",
+      "population": "Ipsos IRF Kyiv city n200",
+      "period": "2025",
+      "original_source_reference": "ipsos_kyiv_cohesion.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "city context",
+      "limitation": "composite index not probability or causal coefficient",
+      "handoff_status": "profile_or_context_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "local_belonging_idps_2023",
+      "evidence_kind": "external_proxy",
+      "value": 80.597015,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n201",
+      "period": "2023-02/03",
+      "original_source_reference": "../../social_support/dif_2023_kyiv_social_intentions.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "IDP profile sensitivity",
+      "limitation": "not all adults",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "local_belonging_idps_2022",
+      "evidence_kind": "external_proxy",
+      "value": 80,
+      "unit": "percent",
+      "population": "DIF Kyiv IDPs n200",
+      "period": "2022-12",
+      "original_source_reference": "../../social_support/dif_2022_kyiv_idp_social_intentions.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "IDP profile sensitivity",
+      "limitation": "all denominator including missing",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "relatives_abroad_iri_2024",
+      "evidence_kind": "external_proxy",
+      "value": 39,
+      "unit": "percent",
+      "population": "IRI Kyiv city n800",
+      "period": "2024",
+      "original_source_reference": "../../shared/unified_search/README.md",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "static contact benchmark",
+      "limitation": "previous published extraction; not network degree",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "auk_social_major_abroad",
+      "evidence_kind": "external_proxy",
+      "value": 9.27,
+      "unit": "percentage points",
+      "population": "AUK women 18-60 hypothetical choice",
+      "period": "2025-01",
+      "original_source_reference": "../../social_support/auk_dce_destination_effects.csv",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "directional benchmark",
+      "limitation": "not threshold or general migration probability",
+      "handoff_status": "benchmark_only",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "social_migration_beta",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "coefficient",
+      "population": "all adult Kyiv residents",
+      "period": "unknown",
+      "original_source_reference": "none",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "scenario only",
+      "limitation": "no calibrated general effect",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    },
+    {
+      "category": "social_support",
+      "parameter_id": "cascade_threshold",
+      "evidence_kind": "unsupported",
+      "value": null,
+      "unit": "fraction of neighbors",
+      "population": "synthetic agents",
+      "period": "unknown",
+      "original_source_reference": "team member 3/4",
+      "evidence_file": "analysis/stage3/social_support/social_evidence.csv",
+      "methodology_file": "analysis/stage3/social_support/README.md",
+      "allowed_use": "not specified here",
+      "limitation": "no threshold identified by these data",
+      "handoff_status": "unavailable",
+      "runtime_eligible": false
+    }
+  ],
+  "profiles": [
+    {
+      "id": "age_activity_joint",
+      "unit": "adult",
+      "source": "analysis/stage3/synthesis/age_employment_joint.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Joint; other_valid_activity is not unemployment.",
+      "cells": [
+        {
+          "category": "18_29|working",
+          "n": 173,
+          "probability": 0.1587405
+        },
+        {
+          "category": "18_29|other_valid_activity",
+          "n": 50,
+          "probability": 0.05206862
+        },
+        {
+          "category": "18_29|unknown",
+          "n": 6,
+          "probability": 0.007204810000000001
+        },
+        {
+          "category": "30_44|working",
+          "n": 339,
+          "probability": 0.26671307
+        },
+        {
+          "category": "30_44|other_valid_activity",
+          "n": 57,
+          "probability": 0.046276279999999996
+        },
+        {
+          "category": "30_44|unknown",
+          "n": 7,
+          "probability": 0.00430705
+        },
+        {
+          "category": "45_59|working",
+          "n": 295,
+          "probability": 0.20263567
+        },
+        {
+          "category": "45_59|other_valid_activity",
+          "n": 61,
+          "probability": 0.04588135
+        },
+        {
+          "category": "45_59|unknown",
+          "n": 7,
+          "probability": 0.0043835
+        },
+        {
+          "category": "60_plus|working",
+          "n": 82,
+          "probability": 0.04831767
+        },
+        {
+          "category": "60_plus|other_valid_activity",
+          "n": 244,
+          "probability": 0.16244476
+        },
+        {
+          "category": "60_plus|unknown",
+          "n": 2,
+          "probability": 0.00102672
+        }
+      ]
+    },
+    {
+      "id": "sex",
+      "unit": "adult",
+      "source": "analysis/stage3/info_sapiens/profiles.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Weighted marginal; not independent of other traits.",
+      "cells": [
+        {
+          "category": "male",
+          "n": 632,
+          "probability": 0.48980677
+        },
+        {
+          "category": "female",
+          "n": 691,
+          "probability": 0.51019323
+        }
+      ]
+    },
+    {
+      "id": "welfare_info_sapiens",
+      "unit": "adult",
+      "source": "analysis/stage3/info_sapiens/profiles.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Weighted marginal; not independent of other traits.",
+      "cells": [
+        {
+          "category": "low",
+          "n": 420,
+          "probability": 0.32651620000000003
+        },
+        {
+          "category": "middle",
+          "n": 337,
+          "probability": 0.24828530000000001
+        },
+        {
+          "category": "high",
+          "n": 518,
+          "probability": 0.38892981
+        },
+        {
+          "category": "unknown",
+          "n": 48,
+          "probability": 0.03626869
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "unit": "adult",
+      "source": "analysis/stage3/info_sapiens/profiles.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Weighted marginal; not independent of other traits.",
+      "cells": [
+        {
+          "category": "primary_basic",
+          "n": 14,
+          "probability": 0.01355601
+        },
+        {
+          "category": "secondary",
+          "n": 77,
+          "probability": 0.08404492
+        },
+        {
+          "category": "vocational",
+          "n": 309,
+          "probability": 0.33614655
+        },
+        {
+          "category": "higher",
+          "n": 916,
+          "probability": 0.5590817299999999
+        },
+        {
+          "category": "unknown",
+          "n": 7,
+          "probability": 0.00717079
+        }
+      ]
+    },
+    {
+      "id": "activity_full_marginal",
+      "unit": "adult",
+      "source": "analysis/stage3/info_sapiens/profiles.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Weighted marginal; not independent of other traits.",
+      "cells": [
+        {
+          "category": "working",
+          "n": 889,
+          "probability": 0.67640692
+        },
+        {
+          "category": "not_working",
+          "n": 110,
+          "probability": 0.08351257000000001
+        },
+        {
+          "category": "pensioner",
+          "n": 266,
+          "probability": 0.18473734
+        },
+        {
+          "category": "student",
+          "n": 36,
+          "probability": 0.0384211
+        },
+        {
+          "category": "unknown",
+          "n": 22,
+          "probability": 0.01692208
+        }
+      ]
+    },
+    {
+      "id": "idp_source_defined",
+      "unit": "adult",
+      "source": "analysis/stage3/info_sapiens/profiles.csv",
+      "denominator": 1323,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Weighted marginal; not independent of other traits.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 215,
+          "probability": 0.19716885
+        },
+        {
+          "category": "no",
+          "n": 1108,
+          "probability": 0.8028311499999999
+        }
+      ]
+    },
+    {
+      "id": "financial_hardship_scale",
+      "unit": "adult",
+      "source": "analysis/stage3/economy/kiis_financial_profiles.csv",
+      "denominator": 1038,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Alternative target; not independent of welfare.",
+      "cells": [
+        {
+          "category": "insufficient_food",
+          "n": 51,
+          "probability": 0.04635046
+        },
+        {
+          "category": "food_but_clothing_difficult",
+          "n": 222,
+          "probability": 0.21456234999999999
+        },
+        {
+          "category": "food_clothing_but_expensive_goods_difficult",
+          "n": 398,
+          "probability": 0.37481101
+        },
+        {
+          "category": "some_expensive_goods",
+          "n": 290,
+          "probability": 0.28161689
+        },
+        {
+          "category": "all_desired_goods",
+          "n": 42,
+          "probability": 0.04226229
+        },
+        {
+          "category": "unknown",
+          "n": 35,
+          "probability": 0.040396989999999994
+        }
+      ]
+    },
+    {
+      "id": "tenure_household",
+      "unit": "household",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "owned_property",
+          "n": 94,
+          "probability": 0.7286821705426356
+        },
+        {
+          "category": "rented",
+          "n": 26,
+          "probability": 0.20155038759689922
+        },
+        {
+          "category": "hosted_for_free",
+          "n": 4,
+          "probability": 0.031007751937984496
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 4,
+          "probability": 0.031007751937984496
+        },
+        {
+          "category": "do_not_know",
+          "n": 1,
+          "probability": 0.007751937984496124
+        }
+      ]
+    },
+    {
+      "id": "tenure_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "owned_property",
+          "n": 202,
+          "probability": 0.7651515151515151
+        },
+        {
+          "category": "rented",
+          "n": 45,
+          "probability": 0.17045454545454544
+        },
+        {
+          "category": "hosted_for_free",
+          "n": 7,
+          "probability": 0.026515151515151516
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 9,
+          "probability": 0.03409090909090909
+        },
+        {
+          "category": "do_not_know",
+          "n": 1,
+          "probability": 0.003787878787878788
+        }
+      ]
+    },
+    {
+      "id": "eviction_risk_household",
+      "unit": "household",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 6,
+          "probability": 0.046511627906976744
+        },
+        {
+          "category": "no",
+          "n": 111,
+          "probability": 0.8604651162790697
+        },
+        {
+          "category": "do_not_know",
+          "n": 11,
+          "probability": 0.08527131782945736
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 1,
+          "probability": 0.007751937984496124
+        }
+      ]
+    },
+    {
+      "id": "eviction_risk_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 13,
+          "probability": 0.04924242424242424
+        },
+        {
+          "category": "no",
+          "n": 223,
+          "probability": 0.8446969696969697
+        },
+        {
+          "category": "do_not_know",
+          "n": 26,
+          "probability": 0.09848484848484848
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 2,
+          "probability": 0.007575757575757576
+        }
+      ]
+    },
+    {
+      "id": "dwelling_damage_household",
+      "unit": "household",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 11,
+          "probability": 0.08527131782945736
+        },
+        {
+          "category": "no",
+          "n": 117,
+          "probability": 0.9069767441860465
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 1,
+          "probability": 0.007751937984496124
+        }
+      ]
+    },
+    {
+      "id": "dwelling_damage_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/housing/reach_2025_kyiv_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Same REACH households; adult member target is size-weighted.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 26,
+          "probability": 0.09848484848484848
+        },
+        {
+          "category": "no",
+          "n": 236,
+          "probability": 0.8939393939393939
+        },
+        {
+          "category": "not_applicable_or_blank",
+          "n": 2,
+          "probability": 0.007575757575757576
+        }
+      ]
+    },
+    {
+      "id": "electricity_and_other_interruptions_household",
+      "unit": "household",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "neither",
+          "n": 55,
+          "probability": 0.4263565891472868
+        },
+        {
+          "category": "electricity_only",
+          "n": 16,
+          "probability": 0.12403100775193798
+        },
+        {
+          "category": "other_only",
+          "n": 32,
+          "probability": 0.24806201550387597
+        },
+        {
+          "category": "both",
+          "n": 23,
+          "probability": 0.17829457364341086
+        },
+        {
+          "category": "unknown",
+          "n": 3,
+          "probability": 0.023255813953488372
+        }
+      ]
+    },
+    {
+      "id": "electricity_and_other_interruptions_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "neither",
+          "n": 108,
+          "probability": 0.4090909090909091
+        },
+        {
+          "category": "electricity_only",
+          "n": 35,
+          "probability": 0.13257575757575757
+        },
+        {
+          "category": "other_only",
+          "n": 67,
+          "probability": 0.2537878787878788
+        },
+        {
+          "category": "both",
+          "n": 50,
+          "probability": 0.1893939393939394
+        },
+        {
+          "category": "unknown",
+          "n": 4,
+          "probability": 0.015151515151515152
+        }
+      ]
+    },
+    {
+      "id": "electricity_and_alternate_energy_household",
+      "unit": "household",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "problems_no_alternative",
+          "n": 28,
+          "probability": 0.21705426356589147
+        },
+        {
+          "category": "problems_alternative_available",
+          "n": 10,
+          "probability": 0.07751937984496124
+        },
+        {
+          "category": "no_problems_no_alternative",
+          "n": 60,
+          "probability": 0.46511627906976744
+        },
+        {
+          "category": "no_problems_alternative_available",
+          "n": 27,
+          "probability": 0.20930232558139536
+        },
+        {
+          "category": "unknown",
+          "n": 4,
+          "probability": 0.031007751937984496
+        }
+      ]
+    },
+    {
+      "id": "electricity_and_alternate_energy_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "problems_no_alternative",
+          "n": 59,
+          "probability": 0.22348484848484848
+        },
+        {
+          "category": "problems_alternative_available",
+          "n": 24,
+          "probability": 0.09090909090909091
+        },
+        {
+          "category": "no_problems_no_alternative",
+          "n": 119,
+          "probability": 0.45075757575757575
+        },
+        {
+          "category": "no_problems_alternative_available",
+          "n": 56,
+          "probability": 0.21212121212121213
+        },
+        {
+          "category": "unknown",
+          "n": 6,
+          "probability": 0.022727272727272728
+        }
+      ]
+    },
+    {
+      "id": "number_of_4_affected_services_household",
+      "unit": "household",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "0",
+          "n": 57,
+          "probability": 0.4418604651162791
+        },
+        {
+          "category": "1",
+          "n": 41,
+          "probability": 0.3178294573643411
+        },
+        {
+          "category": "2",
+          "n": 19,
+          "probability": 0.14728682170542637
+        },
+        {
+          "category": "3_or_4",
+          "n": 9,
+          "probability": 0.06976744186046512
+        },
+        {
+          "category": "unknown",
+          "n": 3,
+          "probability": 0.023255813953488372
+        }
+      ]
+    },
+    {
+      "id": "number_of_4_affected_services_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/infrastructure/reach_joint_utility_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Overlapping joint tables; do not sample independently.",
+      "cells": [
+        {
+          "category": "0",
+          "n": 114,
+          "probability": 0.4318181818181818
+        },
+        {
+          "category": "1",
+          "n": 86,
+          "probability": 0.32575757575757575
+        },
+        {
+          "category": "2",
+          "n": 41,
+          "probability": 0.1553030303030303
+        },
+        {
+          "category": "3_or_4",
+          "n": 19,
+          "probability": 0.07196969696969698
+        },
+        {
+          "category": "unknown",
+          "n": 4,
+          "probability": 0.015151515151515152
+        }
+      ]
+    },
+    {
+      "id": "social_threat_support_joint_household",
+      "unit": "household",
+      "source": "analysis/stage3/social_support/reach_social_joint.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Shared household resource.",
+      "cells": [
+        {
+          "category": "no|no",
+          "n": 88,
+          "probability": 0.6821705426356589
+        },
+        {
+          "category": "no|yes",
+          "n": 15,
+          "probability": 0.11627906976744186
+        },
+        {
+          "category": "yes|no",
+          "n": 14,
+          "probability": 0.10852713178294573
+        },
+        {
+          "category": "yes|yes",
+          "n": 6,
+          "probability": 0.046511627906976744
+        },
+        {
+          "category": "unknown|no",
+          "n": 4,
+          "probability": 0.031007751937984496
+        },
+        {
+          "category": "no|unknown",
+          "n": 2,
+          "probability": 0.015503875968992248
+        }
+      ]
+    },
+    {
+      "id": "children_any_0_17_household",
+      "unit": "household",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 50,
+          "probability": 0.3875968992248062
+        },
+        {
+          "category": "no",
+          "n": 79,
+          "probability": 0.6124031007751938
+        }
+      ]
+    },
+    {
+      "id": "children_age_3_5_household",
+      "unit": "household",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 9,
+          "probability": 0.06976744186046512
+        },
+        {
+          "category": "no",
+          "n": 120,
+          "probability": 0.9302325581395349
+        }
+      ]
+    },
+    {
+      "id": "children_age_6_17_household",
+      "unit": "household",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 129,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 42,
+          "probability": 0.32558139534883723
+        },
+        {
+          "category": "no",
+          "n": 87,
+          "probability": 0.6744186046511628
+        }
+      ]
+    },
+    {
+      "id": "social_threat_support_joint_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/social_support/reach_social_joint.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Shared household resource.",
+      "cells": [
+        {
+          "category": "no|no",
+          "n": 180,
+          "probability": 0.6818181818181818
+        },
+        {
+          "category": "no|yes",
+          "n": 30,
+          "probability": 0.11363636363636363
+        },
+        {
+          "category": "yes|no",
+          "n": 30,
+          "probability": 0.11363636363636363
+        },
+        {
+          "category": "yes|yes",
+          "n": 14,
+          "probability": 0.05303030303030303
+        },
+        {
+          "category": "unknown|no",
+          "n": 8,
+          "probability": 0.030303030303030304
+        },
+        {
+          "category": "no|unknown",
+          "n": 2,
+          "probability": 0.007575757575757576
+        }
+      ]
+    },
+    {
+      "id": "children_any_0_17_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 113,
+          "probability": 0.42803030303030304
+        },
+        {
+          "category": "no",
+          "n": 151,
+          "probability": 0.571969696969697
+        }
+      ]
+    },
+    {
+      "id": "children_age_3_5_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 20,
+          "probability": 0.07575757575757576
+        },
+        {
+          "category": "no",
+          "n": 244,
+          "probability": 0.9242424242424242
+        }
+      ]
+    },
+    {
+      "id": "children_age_6_17_adult_member",
+      "unit": "adult_member",
+      "source": "analysis/stage3/education/reach_child_profiles.csv",
+      "denominator": 264,
+      "evidence_kind": "direct_empirical",
+      "use": "calibration_target_not_independent_draw",
+      "notes": "Age bands overlap; not enrollment or parent status.",
+      "cells": [
+        {
+          "category": "yes",
+          "n": 94,
+          "probability": 0.3560606060606061
+        },
+        {
+          "category": "no",
+          "n": 170,
+          "probability": 0.6439393939393939
+        }
+      ]
+    }
+  ],
+  "conditional_targets": [
+    {
+      "pair": "tenure_x_backup",
+      "group": "rented",
+      "event": "no_backup",
+      "event_households": 21,
+      "other_households": 5,
+      "known_households": 26,
+      "household_pct": 80.769231,
+      "event_adults": 37,
+      "other_adults": 8,
+      "known_adults": 45,
+      "adult_pct": 82.222222,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "tenure_x_backup",
+      "group": "owned_or_hosted",
+      "event": "no_backup",
+      "event_households": 65,
+      "other_households": 32,
+      "known_households": 97,
+      "household_pct": 67.010309,
+      "event_adults": 137,
+      "other_adults": 70,
+      "known_adults": 207,
+      "adult_pct": 66.183575,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "children_x_backup",
+      "group": "minors_present",
+      "event": "no_backup",
+      "event_households": 34,
+      "other_households": 16,
+      "known_households": 50,
+      "household_pct": 68,
+      "event_adults": 74,
+      "other_adults": 39,
+      "known_adults": 113,
+      "adult_pct": 65.486726,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "children_x_backup",
+      "group": "no_minors",
+      "event": "no_backup",
+      "event_households": 55,
+      "other_households": 22,
+      "known_households": 77,
+      "household_pct": 71.428571,
+      "event_adults": 105,
+      "other_adults": 42,
+      "known_adults": 147,
+      "adult_pct": 71.428571,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "children_x_support",
+      "group": "minors_present",
+      "event": "private_support_yes",
+      "event_households": 12,
+      "other_households": 37,
+      "known_households": 49,
+      "household_pct": 24.489796,
+      "event_adults": 28,
+      "other_adults": 84,
+      "known_adults": 112,
+      "adult_pct": 25,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "children_x_support",
+      "group": "no_minors",
+      "event": "private_support_yes",
+      "event_households": 9,
+      "other_households": 69,
+      "known_households": 78,
+      "household_pct": 11.538462,
+      "event_adults": 16,
+      "other_adults": 134,
+      "known_adults": 150,
+      "adult_pct": 10.666667,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "tenure_x_children",
+      "group": "rented",
+      "event": "minors_present",
+      "event_households": 7,
+      "other_households": 19,
+      "known_households": 26,
+      "household_pct": 26.923077,
+      "event_adults": 12,
+      "other_adults": 33,
+      "known_adults": 45,
+      "adult_pct": 26.666667,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    },
+    {
+      "pair": "tenure_x_children",
+      "group": "owned_or_hosted",
+      "event": "minors_present",
+      "event_households": 41,
+      "other_households": 57,
+      "known_households": 98,
+      "household_pct": 41.836735,
+      "event_adults": 96,
+      "other_adults": 113,
+      "known_adults": 209,
+      "adult_pct": 45.933014,
+      "source": "analysis/stage3/synthesis/reach_cross_domain_pairs.csv",
+      "use": "known_case_target_not_independent_draw"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "initial_share",
+      "role": "model_input",
+      "low": 0.05,
+      "reference": 0.15,
+      "high": 0.25,
+      "unit": "fraction",
+      "status": "scenario_assumption_pending_team",
+      "definition": "illustrative seed share at reference conditions; not estimated or pooled from surveys",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "alert_duration",
+      "role": "city_context",
+      "low": 0.723812,
+      "reference": 1.503226,
+      "high": 2.937195,
+      "unit": "hours/day",
+      "status": "historical_quantiles",
+      "definition": "56 months Mar2022-Oct2026; use exact quantile or paired observed month separately",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "scheduled_outage",
+      "role": "city_context",
+      "low": 7.6,
+      "reference": 9.58,
+      "high": 14.1,
+      "unit": "hours/day",
+      "status": "historical_quantiles",
+      "definition": "15 scheduled days in short crisis; not annual or personal exposure",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "rent_change",
+      "role": "city_context",
+      "low": -20,
+      "reference": 0,
+      "high": 30,
+      "unit": "percent",
+      "status": "scenario_assumption_pending_team",
+      "definition": "relative to June2026 observed 10473.75; renter budget only",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "real_purchasing_power_change",
+      "role": "city_context",
+      "low": -33.333333,
+      "reference": -10.603448,
+      "high": 0,
+      "unit": "percent",
+      "status": "scenario_assumption_pending_team",
+      "definition": "illustrative ordered values; reference fixed income under Jan-Oct 2026 price growth; not observed household income; avoid additive CPI and rent",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "education_access",
+      "role": "group_context",
+      "low": null,
+      "reference": null,
+      "high": null,
+      "unit": "ordinal_pending",
+      "status": "unsupported_numeric",
+      "definition": "for relevant group only",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "social_support_availability",
+      "role": "household_context",
+      "low": null,
+      "reference": null,
+      "high": null,
+      "unit": "ordinal_pending",
+      "status": "unsupported_numeric",
+      "definition": "do not convert receipt rate into probability of support under stress",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "behavioral_response",
+      "role": "model_assumption",
+      "low": null,
+      "reference": null,
+      "high": null,
+      "unit": "pending_model_scale",
+      "status": "unsupported_numeric",
+      "definition": "zero-effect control; weak/strong after team agrees scale and mechanism",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    },
+    {
+      "id": "cascade_threshold",
+      "role": "network_assumption",
+      "low": null,
+      "reference": null,
+      "high": null,
+      "unit": "fraction",
+      "status": "unsupported_numeric",
+      "definition": "member 3/4; not identified by these surveys",
+      "source": "analysis/stage3/synthesis/scenario_proposals.csv",
+      "requires_explicit_selection": true
+    }
+  ],
+  "historical_alert_analogues": [
+    {
+      "scenario": "low",
+      "quantile": 0.1,
+      "target_hours_day": 0.723812,
+      "month": "2024-04",
+      "observed_hours_day": 0.678593,
+      "observed_starts_day": 0.833333,
+      "source": "analysis/stage3/safety/alert_scenarios.csv",
+      "notes": "Paired analogue distinct from quantile; median tie choice Aug2025."
+    },
+    {
+      "scenario": "central",
+      "quantile": 0.5,
+      "target_hours_day": 1.503226,
+      "month": "2025-08",
+      "observed_hours_day": 1.472563,
+      "observed_starts_day": 1.516129,
+      "source": "analysis/stage3/safety/alert_scenarios.csv",
+      "notes": "Paired analogue distinct from quantile; median tie choice Aug2025."
+    },
+    {
+      "scenario": "high",
+      "quantile": 0.9,
+      "target_hours_day": 2.937195,
+      "month": "2024-10",
+      "observed_hours_day": 2.570995,
+      "observed_starts_day": 1.741935,
+      "source": "analysis/stage3/safety/alert_scenarios.csv",
+      "notes": "Paired analogue distinct from quantile; median tie choice Aug2025."
+    }
+  ],
+  "outcome_benchmarks": [
+    {
+      "source": "IRI_2023",
+      "population": "Kyiv adults n800",
+      "outcome_type": "conditional aggravation",
+      "definition": "any onward excluding other",
+      "value": 17,
+      "unit": "percent",
+      "period": "2023",
+      "restriction": "conditional only",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "IRI_2024",
+      "population": "Kyiv adults n800",
+      "outcome_type": "conditional aggravation",
+      "definition": "any onward excluding other",
+      "value": 19,
+      "unit": "percent",
+      "period": "2024",
+      "restriction": "conditional only",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "IRI_2023_postwar",
+      "population": "Kyiv adults n800",
+      "outcome_type": "postwar plan",
+      "definition": "no move",
+      "value": 93,
+      "unit": "percent",
+      "period": "2023",
+      "restriction": "remaining 5% approximate; not current baseline",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "DIF_2022_Kyiv",
+      "population": "Kyiv IDPs n200",
+      "outcome_type": "onward plan",
+      "definition": "all asked",
+      "value": 8,
+      "unit": "percent",
+      "period": "2022-12",
+      "restriction": "return excluded; uncertainty retained",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "DIF_2023_Kyiv",
+      "population": "Kyiv IDPs n201",
+      "outcome_type": "onward plan",
+      "definition": "all asked",
+      "value": 19.900498,
+      "unit": "percent",
+      "period": "2023-02/03",
+      "restriction": "return excluded; uncertainty retained",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "DIF_2023_Kyiv_defined",
+      "population": "Kyiv IDPs n171 with defined outcome",
+      "outcome_type": "onward plan",
+      "definition": "defined only",
+      "value": 23.391813,
+      "unit": "percent",
+      "period": "2023-02/03",
+      "restriction": "not all adults",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "KIIS_2025_09",
+      "population": "Kyiv adults asked n111",
+      "outcome_type": "hypothetical citizenship",
+      "definition": "emigrate under hypothetical access",
+      "value": 25.944155,
+      "unit": "percent",
+      "period": "2025-09",
+      "restriction": "weighted all asked",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "UNDP_2025_Kyiv",
+      "population": "Kyiv age14-35",
+      "outcome_type": "desire",
+      "definition": "leave settlement",
+      "value": 17.919075,
+      "unit": "percent",
+      "period": "2025-09",
+      "restriction": "includes minors; no horizon",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "UNDP_2025_Kyiv_abroad",
+      "population": "Kyiv age14-35",
+      "outcome_type": "desire",
+      "definition": "emigrate",
+      "value": 26.589595,
+      "unit": "percent",
+      "period": "2025-09",
+      "restriction": "different question; not additive",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "Kyiv_Digital_316",
+      "population": "IDP integration poll votes n26222",
+      "outcome_type": "desire",
+      "definition": "onward city or abroad",
+      "value": 23.987491,
+      "unit": "percent of votes",
+      "period": "2026-08",
+      "restriction": "not unique people",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    },
+    {
+      "source": "baseline_target",
+      "population": "all current adult Kyiv residents",
+      "outcome_type": "prospective formed city exit intention",
+      "definition": "unconditional comparable outcome",
+      "value": null,
+      "unit": "probability",
+      "period": "unknown",
+      "restriction": "unsupported",
+      "source_file": "analysis/stage3/synthesis/outcome_crosswalk.csv",
+      "runtime_eligible": false
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "empirical_initial_intent_probability",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "income_distribution_uah",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "security_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "economy_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "housing_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "infrastructure_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "education_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "social_response",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "cascade_threshold_distribution",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "3/4"
+    },
+    {
+      "id": "destination_split",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "calendar_horizon",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4 with team"
+    },
+    {
+      "id": "joint_population_generator",
+      "value": null,
+      "status": "unsupported_or_pending",
+      "runtime_eligible": false,
+      "owner": "4/5"
+    }
+  ],
+  "implementation": {
+    "mode": "scenario_only",
+    "requires_team_approval": true,
+    "allow_empirical_forecast": false,
+    "allow_implicit_defaults": false,
+    "allow_proxy_as_coefficient": false,
+    "requires_explicit_joint_generator": true,
+    "requires_explicit_initial_intent_rule": true,
+    "requires_explicit_network_rule": true,
+    "requires_explicit_behavior_parameters": true,
+    "required_run_metadata": [
+      "catalog_version",
+      "population_spec",
+      "network_spec",
+      "factor_state",
+      "behaviour_spec",
+      "random_seed",
+      "target_definition",
+      "assumption_flags"
+    ],
+    "invariants": [
+      "0 <= initial_intent_count <= final_intent_count <= N for monotone MVP",
+      "cascade_additional_count = final_intent_count - initial_intent_count",
+      "sum(new_intents_by_round) = cascade_additional_count",
+      "same seed/population/network for paired comparison",
+      "rounds are not calendar time"
+    ],
+    "overlap_rules": [
+      "Use either aggregate CPI or explicit rent/nonrent budget; no double counting.",
+      "Apply rent shock only to renters.",
+      "Do not add quality-of-life composite to components.",
+      "Separate static support from dynamic cascade.",
+      "Do not draw overlapping REACH joints independently.",
+      "Retain unknown; never coerce null to zero."
+    ]
+  },
+  "source_notes": {
+    "info_sapiens": "https://doi.org/10.48320/489F91E0-496D-4318-BD12-9AAA803E4C6E — ODbL 1.0 insofar as database rights apply; retain attribution/share-alike",
+    "reach": "MSNA 2025; see analysis/stage3/housing/REACH_CLOSEOUT.md; original not republished; public aggregate review pending",
+    "kiis": "See economy/README.md and shared/README.md; retain attribution and ODC-By",
+    "restricted": "No internal Gradus/LSE figures or restricted raw data included. Public release permissions/attributions require review."
+  }
+}
