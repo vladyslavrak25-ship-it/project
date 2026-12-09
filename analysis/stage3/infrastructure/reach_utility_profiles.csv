@@ -1,0 +1,14 @@
+indicator,households,n_households,household_pct,adult_members,n_adults,adult_pct,definition
+district_heating,106,129,82.170543,224,264,84.848485,heating_type_last_winter
+electricity_issues_yes,39,129,30.232558,85,264,32.196970,electricity_problem_last_3_months
+electricity_issues_no,87,129,67.441860,175,264,66.287879,electricity_problem_last_3_months
+electricity_issues_missing,3,129,2.325581,4,264,1.515152,electricity_problem_last_3_months
+other_interruptions_yes,55,129,42.635659,117,264,44.318182,recurrent_other_utility_interruptions_last_3_months
+other_interruptions_no,73,129,56.589147,145,264,54.924242,recurrent_other_utility_interruptions_last_3_months
+other_interruptions_missing,1,129,0.775194,2,264,0.757576,recurrent_other_utility_interruptions_last_3_months
+heating_interruptions,4,129,3.100775,11,264,4.166667,recurrent_utility_interruptions_last_3_months
+hot_water_interruptions,48,129,37.209302,100,264,37.878788,recurrent_utility_interruptions_last_3_months
+cold_water_interruptions,17,129,13.178295,33,264,12.500000,recurrent_utility_interruptions_last_3_months
+alternate_energy_yes,38,129,29.457364,81,264,30.681818,regular_access_to_alternate_energy
+alternate_energy_no,89,129,68.992248,179,264,67.803030,regular_access_to_alternate_energy
+alternate_energy_unknown_or_missing,2,129,1.550388,4,264,1.515152,regular_access_to_alternate_energy
