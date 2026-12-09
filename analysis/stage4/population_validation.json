@@ -1,0 +1,134 @@
+{
+  "status": "candidate_tested",
+  "tests": [
+    {
+      "N": 100,
+      "seed": 1,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.038181818181818206,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 100,
+      "seed": 42,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.038181818181818206,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 100,
+      "seed": 20261209,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.038181818181818206,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 1000,
+      "seed": 1,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.003545454545454546,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 1000,
+      "seed": 42,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.003545454545454546,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 1000,
+      "seed": 20261209,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.003545454545454546,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 10000,
+      "seed": 1,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.00023939393939393858,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 10000,
+      "seed": 42,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.00023939393939393858,
+      "active_cells": 144,
+      "constraints": 8
+    },
+    {
+      "N": 10000,
+      "seed": 20261209,
+      "iterations": 14,
+      "ipf_max_abs_error": 3.612515842021935e-11,
+      "rounded_max_abs_error": 0.00023939393939393858,
+      "active_cells": 144,
+      "constraints": 8
+    }
+  ],
+  "example_N": 10000,
+  "example_seed": 42,
+  "example_counts": {
+    "tenure": {
+      "rented": 1705,
+      "owned_property": 7652,
+      "hosted_for_free": 265,
+      "not_applicable_or_blank": 340,
+      "do_not_know": 38
+    },
+    "age_activity": {
+      "60_plus|other_valid_activity": 1625,
+      "45_59|working": 2026,
+      "60_plus|working": 483,
+      "30_44|working": 2667,
+      "30_44|other_valid_activity": 463,
+      "18_29|other_valid_activity": 521,
+      "18_29|working": 1587,
+      "45_59|other_valid_activity": 459,
+      "45_59|unknown": 44,
+      "30_44|unknown": 43,
+      "18_29|unknown": 72,
+      "60_plus|unknown": 10
+    },
+    "backup": {
+      "yes": 3069,
+      "no": 6780,
+      "unknown": 151
+    },
+    "support": {
+      "no": 8259,
+      "yes": 1666,
+      "unknown": 75
+    },
+    "minors": {
+      "no": 5718,
+      "yes": 4282
+    }
+  },
+  "assumptions": [
+    "adult agent household-context proxy; no simulated multi-adult households or household IDs",
+    "IPF maximum-entropy-style fit to published broad margins; higher-order joint unknown",
+    "cross-source demographic and household blocks shuffled independently; unknown correlation",
+    "sex, welfare, education, IDP, eviction and damage assigned independently of other blocks; no claim of measured association",
+    "student/pensioner split not assigned; broad activity retained; schooling age detail, power history and income not assigned",
+    "no migration response, network or thresholds assigned"
+  ],
+  "execution": "Generator and test functions executed in JS against actual catalog and utility CSV; Node CLI not independently executed."
+}
