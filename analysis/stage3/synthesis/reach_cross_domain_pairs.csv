@@ -1,0 +1,9 @@
+pair,group,event,event_households,other_households,known_households,household_pct,event_adults,other_adults,known_adults,adult_pct
+"tenure_x_backup","rented","no_backup","21","5","26","80.769231","37","8","45","82.222222"
+"tenure_x_backup","owned_or_hosted","no_backup","65","32","97","67.010309","137","70","207","66.183575"
+"children_x_backup","minors_present","no_backup","34","16","50","68.000000","74","39","113","65.486726"
+"children_x_backup","no_minors","no_backup","55","22","77","71.428571","105","42","147","71.428571"
+"children_x_support","minors_present","private_support_yes","12","37","49","24.489796","28","84","112","25.000000"
+"children_x_support","no_minors","private_support_yes","9","69","78","11.538462","16","134","150","10.666667"
+"tenure_x_children","rented","minors_present","7","19","26","26.923077","12","33","45","26.666667"
+"tenure_x_children","owned_or_hosted","minors_present","41","57","98","41.836735","96","113","209","45.933014"
