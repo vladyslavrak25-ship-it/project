@@ -1,0 +1,12 @@
+parameter_id,evidence_kind,value,unit,population,source,simulation_use,limitation
+alert_hours_daily,direct_empirical,1.503226,hours/day,Kyiv city calendar months,alert_scenarios.csv,central historical median,not personal risk or migration effect
+alert_hours_daily_p10,direct_empirical,0.723812,hours/day,Kyiv city calendar months,alert_scenarios.csv,low historical anchor,not forecast
+alert_hours_daily_p90,direct_empirical,2.937195,hours/day,Kyiv city calendar months,alert_scenarios.csv,high historical anchor,not forecast
+alert_paired_scenarios,scenario_assumption,,paired observed month,Kyiv city,alert_scenarios.csv,select low central high observed profiles,nearest month to duration quantile; not independent controls
+subjective_safety,direct_empirical,4.4,score out of 10,Kyiv adults Rating May 2026 n1200,archive METHODS.md,context benchmark,previous published extraction not reverified this pass
+conditional_exit_2023,external_proxy,17,percent,Kyiv adults IRI 2023 n800,iri_kyiv_published_outcomes.csv,conditional deterioration benchmark,rounded sum of three destinations not baseline
+conditional_exit_2024,external_proxy,19,percent,Kyiv adults IRI 2024 n800,iri_kyiv_published_outcomes.csv,conditional deterioration benchmark,rounded sum of three destinations not baseline
+conditional_abroad_2024,external_proxy,6,percent,Kyiv adults IRI 2024 n800,iri_kyiv_published_outcomes.csv,conditional emigration benchmark,not present intention
+hypothetical_citizenship_kyiv,external_proxy,25.944155,percent all asked,Kyiv KIIS 2025 n111,stage3/kiis_2025_09/baseline.csv,hypothetical high-access benchmark,not general intention
+auk_major_security_abroad,external_proxy,12.16,percentage points,Ukraine women 18-60 AUK DCE,auk_dce_destination_effects.csv,separate hypothetical choice benchmark,not transferable effect or causal weight for all Kyiv adults
+security_migration_beta,unsupported,,log odds per unit,Kyiv adults,none,do not set as empirical coefficient,no matched exposure and intention
