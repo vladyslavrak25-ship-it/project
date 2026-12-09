@@ -1,0 +1,10 @@
+source,population,outcome,role,status,restriction
+CES wave5,refugees abroad; former Kyiv n207,return intention and barriers,external comparison,analyzed original,not exit intention of current residents
+KIIS December 2025,current Kyiv adults n287,no own migration intention item identified,agent profile cross-check,analyzed original,weighted descriptive; not effect
+Kyiv Digital poll316,self-selected voters in IDP integration poll,wish to stay/return/move,conditional descriptive check,reanalyzed original,votes not people; no respondent join
+IRI 2023/24,current Kyiv adults n800 per wave,conditional aggravation/postwar plan,scenario benchmark,prior published audit,not unconditional current baseline
+Gradus/LSE,earlier national war panel,movement and plans,internal only,aggregate review,no public results or thresholds without authorization
+CES waves1-4,refugees abroad,return intention,reserve,not reanalyzed,not current Kyiv population
+UNHCR R4,IDP households,plans to move,reserve,not processed this pass,verify permission and city coding first
+MOBILISE,survey sample per documentation,migration,reserve,not processed this pass,permission and population compatibility unverified
+DIF/KIIS freedom security 2025,national adult survey,unverified,reserve,not analyzed,do not assume intention item
