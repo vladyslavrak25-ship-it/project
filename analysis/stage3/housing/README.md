@@ -13,3 +13,6 @@ Cedos 2024 published national 79% owned housing, 14% rented; regional centres 69
 
 ## Handoff status
 housing_evidence.csv records candidates and missing parameters; not the final catalogue. Rental cost reference available; Kyiv-wide tenure, affordability distribution and behavioural coefficient remain unsupported. Retain distinct owner/renter/other categories only as model specification candidates; scenario assumption if distribution not verified. Next: complete REACH raw audit if accessible, then economic profiles (KIIS finances, employment and cost-of-living), while keeping pending data nonblocking.
+
+## Update: REACH closeout (09.12.2026)
+Both raw workbooks have now been analyzed; the earlier access and tenure gaps described above are superseded by [REACH_CLOSEOUT.md](REACH_CLOSEOUT.md). The 2025 city stratum yields 129 households and 264 adult members; 2026 has no Kyiv stratum or UA80 records. See the updated housing_evidence.csv and new profile/burden tables. Working analysis complete for scenario MVP, not a fully calibrated behavioral effect.
