@@ -1,0 +1,15 @@
+indicator,households,household_denominator,household_pct,adult_members,adult_denominator,adult_pct,period
+family_friends_ukraine_loans_or_support,17,129,13.178295,32,264,12.121212,last_30_days
+remittances,6,129,4.651163,14,264,5.303030,last_30_days
+any_private_financial_support,21,129,16.279070,44,264,16.666667,last_30_days
+income_sources_missing,2,129,1.550388,2,264,0.757576,last_30_days
+regular_state_social_benefits,17,129,13.178295,42,264,15.909091,last_30_days
+state_idp_benefits,12,129,9.302326,22,264,8.333333,last_30_days
+threats_limit_social_interactions,20,129,15.503876,44,264,16.666667,last_3_months
+no_threats_limit_social_interactions,105,129,81.395349,212,264,80.303030,last_3_months
+social_threat_unknown,4,129,3.100775,8,264,3.030303,last_3_months
+humanitarian_aid_barrier,28,129,21.705426,63,264,23.863636,last_12_months
+humanitarian_aid_no_barrier,51,129,39.534884,100,264,37.878788,last_12_months
+did_not_attempt_aid,46,129,35.658915,94,264,35.606061,last_12_months
+aid_barrier_unknown_or_missing,4,129,3.100775,7,264,2.651515,last_12_months
+aid_received,34,129,26.356589,75,264,28.409091,last_12_months
