@@ -1,0 +1,10 @@
+scope,indicator,n_valid,n_scope,value,unit,limitation
+all_kyiv_households,reported_rent_or_land_expense,28,129,21.705426,percent,not tenure; selected in H1
+all_kyiv_households,median_rent_or_land_expense,26,129,10500,UAH/30days,includes non-renter households
+all_kyiv_households,mean_rent_or_land_expense,26,129,12600,UAH/30days,includes non-renter households
+rented_households,median_rent_or_land_expense,21,26,10000,UAH/30days,complete rent amount cases
+rented_households,mean_rent_or_land_expense,21,26,12457.142857,UAH/30days,complete rent amount cases
+rented_households,median_rent_to_total_income,16,26,31.873016,percent,complete positive income and rent; one or more ratios over 100%
+rented_households,rent_to_income_ge30,16,26,56.25,percent,9 of 16; threshold illustrative; not official affordability rate
+rented_households,median_rent_to_total_expenditure,21,26,29.914530,percent,complete positive expenditure and rent
+rented_households,rent_to_expenditure_ge30,21,26,47.619048,percent,10 of 21; threshold illustrative
