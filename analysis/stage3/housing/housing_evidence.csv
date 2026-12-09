@@ -1,0 +1,10 @@
+indicator,value,unit,population,period,evidence_kind,allowed_use,limitation
+one_room_rent,10473.75,UAH/month,Kyiv city,2026-06,direct_empirical,nominal scenario reference,not individual rent nor December 2026 baseline
+rent_change_yoy,7.123790,percent,Kyiv city,2025-06/2026-06,direct_empirical,historical context,not behavioural response
+housing_risk,53.233831,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy,IDP sensitivity only,not all Kyiv adults
+housing_secure,14.427861,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy,IDP sensitivity only,not all Kyiv adults
+housing_uncertain,31.343284,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy,IDP sensitivity only,unknown distinct from risk
+housing_missing,0.995025,percent,DIF Kyiv IDPs n201,2023-02/03,external_proxy,missingness audit,not agent characteristic
+housing_risk_OR,1.2,odds ratio,DIF Kyiv IDPs defined outcome n117 risk or secure,2023-02/03,external_proxy,exploratory comparison only,CI 0.365–3.946; not calibrated
+rent_response,,coefficient,all adult Kyiv residents,unknown,unsupported,no calibrated coefficient,do not infer from rent prices or eviction risk
+all_adult_tenure,,distribution,all adult Kyiv residents,unknown,unsupported,leave open,Cedos national and regional-centre data not city-specific

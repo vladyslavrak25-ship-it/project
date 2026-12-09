@@ -1,0 +1,7 @@
+change_pct,nominal_monthly_uah,status
+-20,8379.000000,scenario_assumption
+-10,9426.375000,scenario_assumption
+0,10473.750000,observed_reference
+10,11521.125000,scenario_assumption
+20,12568.500000,scenario_assumption
+30,13615.875000,scenario_assumption

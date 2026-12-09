@@ -1,0 +1,4 @@
+outcome,risk_events,risk_other,secure_events,secure_other,OR,wald_ci_low,wald_ci_high,fisher_p_two_sided
+defined,18,75,4,20,1.200000,0.364909,3.946194,1.000000
+all,18,89,4,25,1.264045,0.392025,4.075790,1.000000
+nonreturn,18,15,4,1,0.300000,0.030199,2.980253,0.374111

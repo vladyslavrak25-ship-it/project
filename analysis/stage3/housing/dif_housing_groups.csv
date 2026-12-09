@@ -1,0 +1,5 @@
+group,n,return_days,return_after_war,stay,move_other,abroad,uncertain,events,defined_n,all_pct,defined_pct,nonreturn_pct
+risk,107,14,46,15,13,5,14,18,93,16.822430,19.354839,54.545455
+secure,29,0,19,1,2,2,5,4,24,13.793103,16.666667,80.000000
+unknown,63,3,29,3,8,9,11,17,52,26.984127,32.692308,85.000000
+all_valid_housing,199,17,94,19,23,16,30,39,169,19.597990,23.076923,67.241379
