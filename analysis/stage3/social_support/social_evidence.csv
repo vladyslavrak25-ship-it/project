@@ -1,0 +1,12 @@
+parameter_id,evidence_kind,value,unit,population,period,source,allowed_use,limitation
+private_financial_support,direct_empirical,16.666667,percent,REACH Kyiv adult household members n264,2025-07/08,reach_social_profiles.csv,household resource profile,receipt last 30 days; not network degree
+social_interaction_threat,direct_empirical,16.666667,percent,REACH Kyiv adult household members n264,2025-07/08,reach_social_profiles.csv,social constraint profile,household reports past 3 months; not general isolation
+aid_barriers,direct_empirical,23.863636,percent,REACH Kyiv adult household members n264,2025-07/08,reach_social_profiles.csv,resource access profile,past 12 months; no attempt kept separate
+aid_received,direct_empirical,28.409091,percent,REACH Kyiv adult household members n264,2025-07/08,reach_social_profiles.csv,resource profile,past 12 months; not independent of need
+social_cohesion_city,direct_empirical,-8,index percentage points,Ipsos IRF Kyiv city n200,2025,ipsos_kyiv_cohesion.csv,city context,composite index not probability or causal coefficient
+local_belonging_idps_2023,external_proxy,80.597015,percent,DIF Kyiv IDPs n201,2023-02/03,../../social_support/dif_2023_kyiv_social_intentions.csv,IDP profile sensitivity,not all adults
+local_belonging_idps_2022,external_proxy,80,percent,DIF Kyiv IDPs n200,2022-12,../../social_support/dif_2022_kyiv_idp_social_intentions.csv,IDP profile sensitivity,all denominator including missing
+relatives_abroad_iri_2024,external_proxy,39,percent,IRI Kyiv city n800,2024,../../shared/unified_search/README.md,static contact benchmark,previous published extraction; not network degree
+auk_social_major_abroad,external_proxy,9.27,percentage points,AUK women 18-60 hypothetical choice,2025-01,../../social_support/auk_dce_destination_effects.csv,directional benchmark,not threshold or general migration probability
+social_migration_beta,unsupported,,coefficient,all adult Kyiv residents,unknown,none,scenario only,no calibrated general effect
+cascade_threshold,unsupported,,fraction of neighbors,synthetic agents,unknown,team member 3/4,not specified here,no threshold identified by these data
