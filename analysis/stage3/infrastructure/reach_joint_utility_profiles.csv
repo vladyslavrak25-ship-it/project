@@ -1,0 +1,16 @@
+indicator,category,households,n_households,household_pct,adult_members,n_adults,adult_pct
+electricity_and_other_interruptions,neither,55,129,42.635659,108,264,40.909091
+electricity_and_other_interruptions,electricity_only,16,129,12.403101,35,264,13.257576
+electricity_and_other_interruptions,other_only,32,129,24.806202,67,264,25.378788
+electricity_and_other_interruptions,both,23,129,17.829457,50,264,18.939394
+electricity_and_other_interruptions,unknown,3,129,2.325581,4,264,1.515152
+electricity_and_alternate_energy,problems_no_alternative,28,129,21.705426,59,264,22.348485
+electricity_and_alternate_energy,problems_alternative_available,10,129,7.751938,24,264,9.090909
+electricity_and_alternate_energy,no_problems_no_alternative,60,129,46.511628,119,264,45.075758
+electricity_and_alternate_energy,no_problems_alternative_available,27,129,20.930233,56,264,21.212121
+electricity_and_alternate_energy,unknown,4,129,3.100775,6,264,2.272727
+number_of_4_affected_services,0,57,129,44.186047,114,264,43.181818
+number_of_4_affected_services,1,41,129,31.782946,86,264,32.575758
+number_of_4_affected_services,2,19,129,14.728682,41,264,15.530303
+number_of_4_affected_services,3_or_4,9,129,6.976744,19,264,7.196970
+number_of_4_affected_services,unknown,3,129,2.325581,4,264,1.515152
