@@ -1,0 +1,4 @@
+scope,outcome,n,events,OR,CI_low,CI_high,p,controls
+six_cities,y,368,66,1.084818,0.562548,2.091964,0.808018,city;woman;employed;poverty
+six_cities,y_all,438,66,1.145644,0.611939,2.144821,0.670863,city;woman;employed;poverty
+six_cities,y_nonreturn,122,66,1.306725,0.486469,3.510048,0.595662,city;woman;employed;poverty
