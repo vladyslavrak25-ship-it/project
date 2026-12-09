@@ -1,0 +1,10 @@
+indicator,value,unit,n_days,definition
+mean,10.562667,hours/day,15,unweighted queue mean then day mean
+minimum,5.55,hours/day,15,minimum daily queue mean
+p10,7.6,hours/day,15,linear interpolation
+p50,9.58,hours/day,15,linear interpolation
+p90,14.1,hours/day,15,linear interpolation
+maximum,19.47,hours/day,15,maximum daily queue mean
+november_22_30_mean,8.551111,hours/day,9,scheduled days
+december_02_07_mean,13.58,hours/day,6,scheduled days
+emergency_unknown,1,days,16,no published hours on 2026-12-01
