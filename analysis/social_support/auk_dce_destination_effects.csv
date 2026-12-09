@@ -1,0 +1,13 @@
+attribute,level,internal_pp,internal_p,abroad_pp,abroad_p,page
+security,partial,6.72,0.058,6.21,0.071,72
+security,major,4.89,0.135,12.16,<0.01,72
+income,partial,1.23,0.659,3.40,0.236,72
+income,major,7.70,0.018,-0.15,0.962,72
+utilities,partial,1.41,0.604,1.60,0.547,72
+utilities,major,-1.09,0.688,5.21,0.050,72
+social_ties,partial,1.78,0.489,4.77,0.050,72
+social_ties,major,-0.94,0.730,9.27,<0.01,72
+housing,partial,9.05,<0.01,2.79,0.404,72
+housing,major,9.15,<0.01,0.36,0.899,72
+aid_political,partial,-3.89,0.263,2.55,0.442,72
+aid_political,major,-5.59,0.077,7.43,0.015,72

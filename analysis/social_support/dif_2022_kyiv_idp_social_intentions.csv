@@ -1,0 +1,8 @@
+predictor,code,n,stay,return_soon,return_after_liberation,return_after_war,other_settlement,abroad,undecided
+V33,-99,3,0,1,0,1,0,0,1
+V33,1,61,6,1,0,23,2,6,23
+V33,2,99,6,6,10,40,0,7,30
+V33,3,28,2,1,0,10,0,0,15
+V33,4,9,0,1,0,3,0,1,4
+V41_2,0,131,11,4,5,43,2,6,60
+V41_2,1,69,3,6,5,34,0,8,13

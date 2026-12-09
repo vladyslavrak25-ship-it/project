@@ -1,0 +1,11 @@
+source,year,population,measure,value,unit,n_reference
+Razumkov_KSF,2026,adults_Ukraine,all_post2022_departed_close_relatives_still_abroad,28.9,percent,1200
+Razumkov_KSF,2026,adults_Ukraine,mixed_returned_and_still_abroad_relatives,12,percent,1200
+Razumkov_KSF,2026,adults_Ukraine,all_departed_relatives_returned,12,percent,1200
+Razumkov_KSF,2026,adults_Ukraine,no_close_relatives_departed_since2022,43.4,percent,1200
+Razumkov_KSF,2026,adults_Ukraine,definitely_or_rather_plan_permanent_emigration_after_war,9.2,percent,1200
+KSE_Barometer,2026,would_like_to_stay_Ukraine,family_social_ties_as_reason_to_stay,59,percent,
+KSE_Barometer,2026,would_like_to_leave_Ukraine,family_social_ties_as_reason_to_stay,37,percent,
+KSE_Barometer,2026,would_like_to_leave_Ukraine,reunite_family_abroad_as_reason_to_leave,9,percent,
+Gradus,2026,adults_Ukraine_18_60,empty_circle_factor_reported_strength,38,percent,600
+Gradus,2026,adults_Ukraine_18_60,social_cohesion_retention_strength_index,65,percent,600
