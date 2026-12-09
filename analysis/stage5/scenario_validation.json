@@ -1,0 +1,108 @@
+{
+  "status": "candidate_tested",
+  "tests": [
+    {
+      "name": "renter +30% context and shock",
+      "passed": true
+    },
+    {
+      "name": "no duplicate economic shock",
+      "passed": true
+    },
+    {
+      "name": "reserve arithmetic",
+      "passed": true
+    },
+    {
+      "name": "no behavioral output",
+      "passed": true
+    },
+    {
+      "name": "owner zero rent shock",
+      "passed": true
+    },
+    {
+      "name": "unknown tenure remains unknown",
+      "passed": true
+    },
+    {
+      "name": "unknown reserve remains unknown",
+      "passed": true
+    },
+    {
+      "name": "no children no child effect",
+      "passed": true
+    },
+    {
+      "name": "aggregate mode excludes separate rent shock",
+      "passed": true
+    },
+    {
+      "name": "reject null input",
+      "passed": true
+    },
+    {
+      "name": "reject out of bounds",
+      "passed": true
+    },
+    {
+      "name": "reject unknown ordinal",
+      "passed": true
+    },
+    {
+      "name": "reject absent budget mode",
+      "passed": true
+    }
+  ],
+  "example": {
+    "agent_id": 1,
+    "reference_initial_share": 0.15,
+    "initial_intent": null,
+    "migration_probability": null,
+    "safety": {
+      "alert_hours_per_day": 1.503226,
+      "scope": "city context not personal exposure"
+    },
+    "economy": {
+      "purchasing_power_change_pct": null,
+      "active": false,
+      "welfare": "low"
+    },
+    "housing": {
+      "tenure": "rented",
+      "rent_shock_pct": 30,
+      "active": true,
+      "one_room_market_reference_uah_month": 13615.875,
+      "market_context_only": true,
+      "eviction_risk": "unknown",
+      "dwelling_damage": "no"
+    },
+    "infrastructure": {
+      "scheduled_outage_hours_day": 9.58,
+      "alternative_energy": "yes",
+      "assumed_reserve_hours": 4,
+      "illustrative_uncovered_hours": 5.58
+    },
+    "education": {
+      "children_present": "yes",
+      "child_related_access_change": "worsened",
+      "adult_education_relevance": null
+    },
+    "social": {
+      "private_support_receipt": "no",
+      "scenario_availability": "unchanged",
+      "social_threat": "no",
+      "actual_available_support": null
+    },
+    "assumption_flags": [
+      "no migration probability or behavior coefficient",
+      "reference initial share not allocated here",
+      "only one economic/rent shock active; market rent is context",
+      "backup duration hypothetical and fully covers that many scheduled hours",
+      "ordinal education and support changes are proposed, not measured",
+      "adult education relevance not inferred from broad activity",
+      "no social cascade or household clusters"
+    ]
+  },
+  "execution": "Functions executed in JS against actual catalog; Node CLI not independently executed"
+}
