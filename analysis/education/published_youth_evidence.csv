@@ -1,0 +1,11 @@
+source,year,population,measure,value,unit,n_reference,page
+reSCORE,2023,Kyiv city age 18-35,migration_tendency,3.8,index_0_to_10,2185,28
+reSCORE,2023,Kyiv oblast age 18-35,migration_tendency,4.4,index_0_to_10,2185,28
+reSCORE,2023,Ukraine age 18-35,migration_tendency,4.4,index_0_to_10,2185,28
+reSCORE,2023,Kyiv city age 18-35,locality_satisfaction,8.1,index_0_to_10,2185,27
+UNDP_Rating,2025,Ukraine youth who wish to emigrate,insufficient_education_opportunities_as_motive,7,percent,595,53
+UNDP_Rating,2025,Ukraine youth who wish to emigrate,better_material_wellbeing_as_motive,47,percent,595,53
+UNDP_Rating,2025,Ukraine youth who wish to emigrate,hostilities_as_motive,39,percent,595,53
+UNDP_Rating,2025,Ukraine youth who wish to emigrate,job_opportunities_as_motive,35,percent,595,53
+UNDP_Rating,2025,Ukraine youth who wish to emigrate,close_people_abroad_as_motive,11,percent,595,53
+UNDP_Rating,2025,Ukraine youth,reported_correlation_education_access_and_emigration_readiness,0.120,Pearson_r,,53

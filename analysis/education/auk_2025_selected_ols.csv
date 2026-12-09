@@ -1,0 +1,9 @@
+predictor,unit,outcome,beta,se,significance,n,page
+child_education_risk_ukraine,one_point_1_to_7,stay_ukraine_1_to_7,-0.022,0.020,ns,2018,94
+child_education_risk_ukraine,one_point_1_to_7,stay_settlement_1_to_7,-0.019,0.023,ns,2018,94
+child_education_risk_ukraine,one_point_1_to_7,consider_long_term_abroad_1_to_7,0.091,0.023,p_lt_0.01,2018,94
+financial_support_risk_ukraine,one_point_1_to_7,consider_long_term_abroad_1_to_7,0.084,0.025,p_lt_0.01,2018,94
+expects_study_in_3_years,binary,consider_long_term_abroad_1_to_7,0.637,0.158,p_lt_0.01,2018,96
+expects_unskilled_other_profession_in_3_years,binary,consider_long_term_abroad_1_to_7,0.365,0.110,p_lt_0.01,2018,96
+expects_war_worsens_in_3_years,binary,consider_long_term_abroad_1_to_7,0.323,0.159,p_lt_0.05,2018,97
+expects_war_ends_in_3_years,binary,consider_long_term_abroad_1_to_7,-0.282,0.130,p_lt_0.05,2018,97
