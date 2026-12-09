@@ -1,0 +1,7 @@
+outcome_code,outcome,count,denominator
+1,return_home_next_days,17,201
+2,return_home_after_war,95,201
+3,stay_current_city,19,201
+4,move_other_settlement,24,201
+5,move_abroad,16,201
+6,uncertain_or_refusal,30,201
