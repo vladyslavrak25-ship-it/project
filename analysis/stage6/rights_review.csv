@@ -1,0 +1,11 @@
+source_family,documented_license,checked_reference,status
+CES waves 1-4,ODC-By 1.0,data/00_shared/ces_refugees_wave4/README.md,local notice confirmed; legal audit pending
+CES wave5,ODC-By 1.0,data/00_shared/ces_refugees_wave5/README.md,local notice confirmed; legal audit pending
+DIF KIIS freedom security,ODC-By 1.0,data/00_shared/dif_kiis_freedom_security_2025/README.md,local notice confirmed; legal audit pending
+Info Sapiens IDP,ODbL 1.0,data/00_shared/info_sapiens_idps_2022_2026/README.md,attribution and share alike required
+Info Sapiens employment,ODbL 1.0,data/02_economy/info_sapiens_employment_2020_2026/README.md,attribution and share alike required
+KIIS September 2025,ODC-By 1.0,data/01_safety/kiis_2025_09/README.md,local notice confirmed; legal audit pending
+DIF IDP local 2022,ODC-By 1.0,data/06_social_support/dif_idp_local_2022/README.md,local notice confirmed; legal audit pending
+REACH 2025,unconfirmed for republication,analysis/stage3/housing/REACH_CLOSEOUT.md,raw excluded; review aggregate rights
+Gradus LSE,restricted internal,analysis/stage3/shared/README.md,no public derived figures authorized; verify historical branches separately
+Other datasets,individual review required,docs/stage2_closeout_2026-12-09.md,not fully audited

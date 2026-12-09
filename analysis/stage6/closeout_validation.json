@@ -1,0 +1,12 @@
+{
+  "status": "partial_audit_handoff_ready",
+  "source_commit": "56607166c6c9d2ca60e23d929d99d67b32c68304",
+  "persisted_reports_checked": true,
+  "catalog_negative_tests": 4,
+  "population_test_combinations": 9,
+  "scenario_tests": 13,
+  "full_raw_replication": false,
+  "full_license_audit": false,
+  "node_cli_independent_run": false,
+  "engine_integration": false
+}
