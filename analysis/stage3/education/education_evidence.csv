@@ -1,0 +1,11 @@
+parameter_id,evidence_kind,value,unit,population,period,source,allowed_use,limitation
+adult_higher_education,direct_empirical,55.908173,percent,Info Sapiens adult Kyiv n1323,2025,../info_sapiens/profiles.csv,agent education profile,weighted marginal; not migration effect
+adult_student,direct_empirical,3.842110,percent,Info Sapiens adult Kyiv n1323,2025,../info_sapiens/profiles.csv,agent activity profile,source main activity student only
+adult_in_hh_with_minors,direct_empirical,42.803030,percent,REACH Kyiv adult members n264,2025-07/08,reach_child_profiles.csv,household education relevance,not necessarily parents; clustered
+adult_in_hh_with_school_age,direct_empirical,35.606061,percent,REACH Kyiv adult members n264,2025-07/08,reach_child_profiles.csv,household education relevance,age 6-17 is proxy not enrollment
+youth_kyiv_leave_wish,external_proxy,17.919075,percent,UNDP Rating Kyiv age14-35,2025-09,youth_subgroups.csv,youth benchmark,Q21 desire not plan; includes minors
+youth_kyiv_emigrate_wish,external_proxy,26.589595,percent,UNDP Rating Kyiv age14-35,2025-09,youth_subgroups.csv,youth benchmark,Q24 desire not plan; includes minors
+youth_education_motive,external_proxy,8.013356,percent,Ukraine youth wanting emigrate Q25 table base reconstructed 599,2025-09,youth_subgroups.csv,conditional motive context,published report differs 7% n595; not weight
+child_education_risk_ols,external_proxy,0.091,score point per predictor point,AUK women 18-60 n2018,2025-01,../../education/auk_2025_selected_ols.csv,qualitative scenario sensitivity,1-7 score not probability; association
+education_need_adjusted_or,external_proxy,1.084818,odds ratio,DIF IDPs six cities n368,2023-02/03,dif_education_adjusted.csv,exploratory association,CI 0.563-2.092; not all Kyiv adults
+education_response,unsupported,,coefficient,all adult Kyiv residents,unknown,none,do not use empirical coefficient,no matched representative outcome
