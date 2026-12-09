@@ -1,0 +1,9 @@
+question,group,n_asked,n,weighted_pct
+k2v,expect_attack,510,275,55.597725
+k2v,half_half,510,154,27.966821
+k2v,not_expect_attack,510,47,10.25291
+k2v,unknown,510,34,6.182544
+k3v,expect_attack,513,361,69.466853
+k3v,half_half,513,81,15.997742
+k3v,not_expect_attack,513,42,7.41898
+k3v,unknown,513,29,7.116425
