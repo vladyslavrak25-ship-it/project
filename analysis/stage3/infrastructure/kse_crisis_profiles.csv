@@ -1,0 +1,13 @@
+indicator,count,denominator,percent,definition
+central_electricity_unavailable,337,542,62.177122,not available from centralized network at survey time
+central_hot_water_unavailable,446,542,82.287823,not available from centralized network at survey time
+central_cold_water_unavailable,256,542,47.232472,not available from centralized network at survey time
+central_heating_unavailable,332,542,61.254613,not available from centralized network at survey time
+none_central_services,166,542,30.627306,explicit none of four listed centralized services
+temp_below_16,185,542,34.132841,temperature categories below zero through 10-15
+temp_below_10,36,542,6.642066,temperature categories below zero and 0-9
+fully_autonomous,51,542,9.409594,self reported
+grid_sufficient_reserves,18,542,3.321033,self reported
+grid_insufficient_reserves,311,542,57.380074,self reported
+other_autonomy,41,542,7.564576,self reported
+unknown_autonomy,121,542,22.324723,self reported
