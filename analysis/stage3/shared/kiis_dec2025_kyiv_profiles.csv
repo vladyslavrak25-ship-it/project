@@ -1,0 +1,9 @@
+indicator,variable,codes,n,denominator,weighted_pct
+financial_hardship,V445,1;2,75,287,26.0065
+experienced_shelling,V220_5,1,64,287,21.5588
+family_separation_gt3months,V220_7,1,44,287,19.4989
+lost_job,V220_8,1,7,287,3.5663
+lack_means_of_subsistence,V220_11,1,7,287,2.7494
+helplessness,V220_12,1,20,287,7.416
+higher_education_or_scientific_degree,V439,4;5,189,287,68.1884
+student_main_activity,V441,9,10,287,3.7201
