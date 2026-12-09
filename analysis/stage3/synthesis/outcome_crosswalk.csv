@@ -1,0 +1,12 @@
+source,population,outcome_type,definition,value,unit,period,restriction
+"IRI_2023","Kyiv adults n800","conditional aggravation","any onward excluding other","17.000000","percent","2023","conditional only"
+"IRI_2024","Kyiv adults n800","conditional aggravation","any onward excluding other","19.000000","percent","2024","conditional only"
+"IRI_2023_postwar","Kyiv adults n800","postwar plan","no move","93.000000","percent","2023","remaining 5% approximate; not current baseline"
+"DIF_2022_Kyiv","Kyiv IDPs n200","onward plan","all asked","8.000000","percent","2022-12","return excluded; uncertainty retained"
+"DIF_2023_Kyiv","Kyiv IDPs n201","onward plan","all asked","19.900498","percent","2023-02/03","return excluded; uncertainty retained"
+"DIF_2023_Kyiv_defined","Kyiv IDPs n171 with defined outcome","onward plan","defined only","23.391813","percent","2023-02/03","not all adults"
+"KIIS_2025_09","Kyiv adults asked n111","hypothetical citizenship","emigrate under hypothetical access","25.944155","percent","2025-09","weighted all asked"
+"UNDP_2025_Kyiv","Kyiv age14-35","desire","leave settlement","17.919075","percent","2025-09","includes minors; no horizon"
+"UNDP_2025_Kyiv_abroad","Kyiv age14-35","desire","emigrate","26.589595","percent","2025-09","different question; not additive"
+"Kyiv_Digital_316","IDP integration poll votes n26222","desire","onward city or abroad","23.987491","percent of votes","2026-08","not unique people"
+"baseline_target","all current adult Kyiv residents","prospective formed city exit intention","unconditional comparable outcome","","probability","unknown","unsupported"
