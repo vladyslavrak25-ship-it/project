@@ -1,0 +1,17 @@
+date,status,queues,queues_published,avg_scheduled_hours_off,min_scheduled_hours_off,max_scheduled_hours_off
+2026-11-22,scheduled,60,60,5.55,3.5,7.5
+2026-11-23,scheduled,60,60,9.17,8,10.5
+2026-11-24,scheduled,60,60,9.58,8.5,12
+2026-11-25,scheduled,60,60,7.3,4.5,9.5
+2026-11-26,scheduled,60,60,8.05,4.5,10
+2026-11-27,scheduled,60,60,9.38,8,12.5
+2026-11-28,scheduled,60,60,8.17,4.5,10
+2026-11-29,scheduled,60,60,9.38,7,12
+2026-11-30,scheduled,60,60,10.38,6.5,13.5
+2026-12-01,emergency,60,0,,,
+2026-12-02,scheduled,60,60,19.47,18,21.5
+2026-12-03,scheduled,60,60,15,13,17.5
+2026-12-04,scheduled,60,60,11.75,10,14
+2026-12-05,scheduled,60,60,11.08,9.5,13.5
+2026-12-06,scheduled,60,60,12.75,11,16.5
+2026-12-07,scheduled,60,60,11.43,10,14.5
