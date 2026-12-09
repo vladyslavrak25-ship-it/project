@@ -1,0 +1,11 @@
+variable,group,n,moved
+expdi,Marked,388,64
+expdi,Not marked,201,30
+exple,Marked,174,45
+exple,Not marked,415,49
+expdmh,Marked,369,64
+expdmh,Not marked,220,30
+expsfm,Marked,265,67
+expsfm,Not marked,324,27
+expldh,Marked,53,21
+expldh,Not marked,536,73
